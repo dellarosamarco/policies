@@ -1,6 +1,6 @@
 # Privacy Policy — Kage Strike: Ninja Hero
 
-**Last updated:** November 28, 2026
+**Last updated:** November 29, 2026
 **App:** Kage Strike: Ninja Hero (Android package `com.MaarcoDev.kagestrike`)
 **Developer:** MaarcoDev
 **Contact:** hoenngames@gmail.com
@@ -9,7 +9,7 @@ This policy explains what information Kage Strike: Ninja Hero ("the Game", "we")
 
 ## 1. Data stored on your device
 
-The Game saves your progress only on your device: levels completed, stars, coins, unlocked ninjas, weapons and skills, upgrades, achievements and settings. This data is not sent to us. It is deleted when you uninstall the Game, clear its data, or use **Settings → Reset progress**.
+The Game saves your progress only on your device: levels completed, stars, coins and gems, unlocked ninjas, upgrades, daily rewards and quests, achievements and settings. This data is not sent to us. It is deleted when you uninstall the Game, clear its data, or use **Settings → Reset progress**.
 
 ## 2. No advertising and no tracking
 
