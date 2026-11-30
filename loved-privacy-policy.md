@@ -1,6 +1,6 @@
 # Loved — Privacy Policy
 
-Last updated: November 9, 2026
+Last updated: November 30, 2026
 
 This policy explains how we process your personal data when you use Loved (the "App"), under Regulation (EU) 2016/679 (GDPR).
 
@@ -11,11 +11,13 @@ Marco Della Rosa, Italy · hoenngames@gmail.com
 ## What we process
 
 - **Account:** email address and password, or your Google / Apple sign-in. Passwords are handled by Firebase Authentication; we never see them.
-- **Profile:** name, date of birth (to check you are an adult and show your age), gender, who you want to meet, what you are looking for, interests, bio, job, city and up to 6 photos.
+- **Profile:** name, date of birth (to check you are an adult and show your age), gender, who you want to meet, what you are looking for, interests, bio, job, city, up to 6 photos and up to 3 icebreaker questions with your answers.
 - **Sensitive data:** your gender preferences may reveal your sexual orientation. We process them only with your explicit consent (Art. 9(2)(a) GDPR), which we ask for before collecting them.
 - **Verification selfie:** if you request the verified badge, a selfie that a moderator compares with your photos. It is never shown to other users.
 - **Approximate location:** with your permission we store only an approximate area (about 5 km) in a private record, to suggest people nearby. We never store your precise location and other users only see a rounded distance (never less than 1 km).
-- **Activity:** likes, passes, super likes, matches, chat messages, read receipts, reports and blocks.
+- **Activity:** likes, passes, super likes, matches, chat messages (text, photos and voice messages), read receipts, reports and blocks.
+- **Posts and comments:** the posts you publish on the Feed (text, up to 4 photos or a voice note), the comments you write and the likes you give. We count likes but never show who liked a post.
+- **Camera, photos and microphone:** used only when you choose to take or pick a photo, or to record a voice message (up to 2 minutes). Recordings and photos are uploaded only when you send them.
 - **Settings and consents:** distance and age filters, incognito mode, notification preferences, and the date and version of the terms and consents you accepted.
 - **Device:** push notification token, platform, language, and app integrity checks (Google Play Integrity / Apple App Attest) used to block counterfeit clients.
 
@@ -30,11 +32,11 @@ We do not use advertising SDKs and we do not sell your data.
 
 ## Automatic photo moderation
 
-Uploaded photos are automatically checked with Google Cloud Vision SafeSearch. Explicit or violent photos are deleted and removed from your profile, and you are notified. A person can review the decision if you write to us.
+Uploaded photos (profile, chat and Feed photos) are automatically checked with Google Cloud Vision SafeSearch. Explicit or violent photos are deleted and removed from your profile, chat or post, and you are notified. A person can review the decision if you write to us.
 
 ## What other users see
 
-Your name, age, photos, bio, job, city, interests, what you are looking for, the verified badge and an approximate distance. Chat messages are visible only to the person you matched with. We never show your email, full date of birth or location. In incognito mode your profile is not shown in other people's suggestions.
+Your name, age, photos, bio, job, city, interests, what you are looking for, the verified badge and an approximate distance. Your icebreaker answers are shown on your profile. Your posts and comments on the Feed are visible to other users who could be suggested to you (compatible and nearby), and comments are visible to everyone who can see that post. Chat messages, photos and voice messages are visible only to the person you matched with. We never show your email, full date of birth or location. In incognito mode your profile is not shown in other people's suggestions.
 
 ## Who we share data with
 
@@ -45,7 +47,7 @@ Some data is stored or processed outside the EU (for example, photos are stored 
 
 ## How long
 
-We keep your data while your account is active. When you delete your account we delete your account, profile, photos, matches and messages. Reports and moderation records may be kept for a limited time for users' safety, to prevent banned users from returning, or when required by law.
+We keep your data while your account is active. When you delete your account we delete your account, profile, photos, matches, messages (including chat photos and voice messages), posts and comments. Reports and moderation records may be kept for a limited time for users' safety, to prevent banned users from returning, or when required by law.
 
 ## Your rights
 
