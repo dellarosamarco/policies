@@ -1,13 +1,13 @@
 # Loved — Account and Data Deletion
 
-**Last updated: November 9, 2026**
+**Last updated: November 30, 2026**
 
 This page explains how to delete your Loved account and the data associated with it.
 
 ## Delete from the app
 
 1. Open **Loved** and sign in.
-2. Go to the **Profile** tab and open **Settings**.
+2. Go to the **Profile** tab and scroll to the bottom.
 3. Tap **Delete account**.
 4. Confirm, entering your password again if asked.
 
@@ -16,7 +16,8 @@ Deletion is immediate and cannot be undone. It removes:
 - your account (Firebase Authentication user);
 - your profile, photos and verification selfie;
 - your private data (email, date of birth, approximate location, consents, settings);
-- your likes, passes, matches and chat messages;
+- your likes, passes, matches and chat messages, including chat photos and voice messages;
+- your Feed posts, comments and likes;
 - your blocks and device registrations for notifications.
 
 Before deleting, you can download a copy of your data from **Profile → Download my data**.
