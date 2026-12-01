@@ -1,12 +1,12 @@
-# Loved — Account and Data Deletion
+# Lovedr — Account and Data Deletion
 
 **Last updated: November 30, 2026**
 
-This page explains how to delete your Loved account and the data associated with it.
+This page explains how to delete your Lovedr account and the data associated with it.
 
 ## Delete from the app
 
-1. Open **Loved** and sign in.
+1. Open **Lovedr** and sign in.
 2. Go to the **Profile** tab and scroll to the bottom.
 3. Tap **Delete account**.
 4. Confirm, entering your password again if asked.
