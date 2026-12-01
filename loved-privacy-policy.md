@@ -1,8 +1,8 @@
-# Loved — Privacy Policy
+# Lovedr — Privacy Policy
 
 Last updated: December 1, 2026
 
-This policy explains how we process your personal data when you use Loved (the "App"), under Regulation (EU) 2016/679 (GDPR).
+This policy explains how we process your personal data when you use Lovedr (the "App"), under Regulation (EU) 2016/679 (GDPR).
 
 ## Data controller
 

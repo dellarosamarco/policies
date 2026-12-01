@@ -1,8 +1,8 @@
-# Loved — Terms of Service
+# Lovedr — Terms of Service
 
 Last updated: November 9, 2026
 
-These Terms govern your use of the Loved app (the "App"), provided by Marco Della Rosa, Italy ("we"). By creating an account you accept these Terms and the [Privacy Policy](https://github.com/dellarosamarco/policies/blob/main/loved-privacy-policy.md).
+These Terms govern your use of the Lovedr app (the "App"), provided by Marco Della Rosa, Italy ("we"). By creating an account you accept these Terms and the [Privacy Policy](https://github.com/dellarosamarco/policies/blob/main/loved-privacy-policy.md).
 
 ## 1. Who can use the App
 
@@ -12,7 +12,7 @@ These Terms govern your use of the Loved app (the "App"), provided by Marco Dell
 
 ## 2. What the App offers
 
-Loved shows you profiles of other people, lets you like or pass on them and, when the like is mutual, chat with your match. We don't verify every user's identity: the verified badge only means a moderator matched a selfie with the profile photos.
+Lovedr shows you profiles of other people, lets you like or pass on them and, when the like is mutual, chat with your match. We don't verify every user's identity: the verified badge only means a moderator matched a selfie with the profile photos.
 
 ## 3. Rules of conduct
 

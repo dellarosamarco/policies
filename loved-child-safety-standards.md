@@ -1,19 +1,19 @@
-# Loved — Child Safety Standards
+# Lovedr — Child Safety Standards
 
 **Last updated: November 9, 2026**
 
-Loved is a dating app for adults only. We have zero tolerance for child sexual abuse and exploitation (CSAE) and for any content or behaviour that sexualises, grooms or endangers minors.
+Lovedr is a dating app for adults only. We have zero tolerance for child sexual abuse and exploitation (CSAE) and for any content or behaviour that sexualises, grooms or endangers minors.
 
 ## Age requirement
 
-- Loved may be used only by people aged **18 or older**.
+- Lovedr may be used only by people aged **18 or older**.
 - Every user must enter a date of birth at sign-up; accounts under 18 cannot be created.
 - Users must confirm they are adults and accept the [Terms of Service](https://github.com/dellarosamarco/policies/blob/main/loved-terms-of-service.md) before using the app.
 - If we learn that an account belongs to a minor, we close it.
 
 ## Prohibited content and behaviour
 
-It is strictly forbidden to use Loved to:
+It is strictly forbidden to use Lovedr to:
 
 - share, request or promote child sexual abuse material (CSAM) or any sexual content involving minors;
 - groom, solicit or attempt to contact minors;
@@ -36,7 +36,7 @@ When we become aware of CSAM or of a child at risk, we remove the content, ban t
 
 ## Compliance
 
-Loved complies with applicable child safety laws and regulations, including Google Play's Child Safety Standards policy.
+Lovedr complies with applicable child safety laws and regulations, including Google Play's Child Safety Standards policy.
 
 ## Contact
 
