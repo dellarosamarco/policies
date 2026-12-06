@@ -1,16 +1,16 @@
 # Privacy Policy – Vesperglass
 
-**Last updated:** December 5, 2026
+**Last updated:** December 6, 2026
 **App:** Vesperglass (Android package `com.MaarcoDev.vesperglass`)
 **Developer:** MaarcoDev (Google Play developer account "Workout Master")
 **Contact:** [hoenngames@gmail.com](mailto:hoenngames@gmail.com)
 
 This Privacy Policy explains how **Vesperglass** ("the Game", "we", "us"), developed by MaarcoDev, handles information when you play the Game.
 
-**In short: the Game does not collect, transmit or share any personal data.**
+**In short: the Game itself does not collect personal data. The only online feature is optional: Google Play Games achievements.**
 
-- No account or sign-in is required.
-- No advertising, no analytics, no tracking and no third-party SDKs that collect data.
+- No account is required. Signing in to Google Play Games is optional and the Game is complete without it.
+- No advertising, no advertising ID, no tracking and no analytics of our own.
 - No in-app purchases. The Game is a one-time paid download.
 - The Game works completely offline and does not need an internet connection.
 
@@ -20,7 +20,17 @@ Your game progress and settings (save slots, explored map, unlocked abilities, u
 
 ## 2. Data we collect
 
-None. The Game does not send any information to us or to third parties.
+We do not run any servers and we receive no personal data from the Game.
+
+**Google Play Games (optional).** The Game includes Google Play Games Services so that your achievements can appear in your Play Games profile. If you have a Play Games profile and are signed in, Google collects and processes, under the [Google Privacy Policy](https://policies.google.com/privacy):
+
+- your Play Games identity (player ID, gamer name and avatar), which is shared with the Game so that it can show that you are signed in;
+- the achievements you unlock in the Game;
+- diagnostics and analytics about the Play Games SDK itself, which Google uses to keep its service stable.
+
+This data is sent to Google encrypted in transit and is used only to provide the achievements feature. We do not copy it anywhere else and we do not share it with anyone. If you never sign in to Play Games, none of it is sent: achievements are then kept only on your device.
+
+You can sign out, hide your activity or delete your Play Games data for the Game at any time from your [Play Games profile](https://play.google.com/games/profile) or your [Google Account](https://myaccount.google.com).
 
 ## 3. Permissions
 
@@ -28,15 +38,15 @@ The Game may use device vibration (haptics) and a connected game controller only
 
 ## 4. Third parties
 
-The Game is distributed through Google Play. When you buy and download it, Google processes your purchase and download data under its own [Privacy Policy](https://policies.google.com/privacy). We never receive your payment details. The Game itself contains no third-party services that collect data.
+The Game is distributed through Google Play. When you buy and download it, Google processes your purchase and download data under its own [Privacy Policy](https://policies.google.com/privacy). We never receive your payment details. Apart from the optional Google Play Games feature described in section 2 and Google Play's own in-app review prompt (your rating and review are entered in Google Play, not in the Game), the Game contains no third-party services.
 
 ## 5. Children
 
-The Game contains fantasy combat and is not directed at children under 13. It collects no personal data from anyone, including children.
+The Game contains fantasy combat and is not directed at children under 13. We do not knowingly collect personal data from children.
 
 ## 6. Your rights
 
-Because we do not collect or store any personal data, there is no data we can access, correct or delete on your behalf. You can remove all game data at any time by uninstalling the Game or clearing its data. If you have any question or request (for example under the GDPR), contact us at the address below; you can also lodge a complaint with your local data protection authority.
+We do not store any personal data ourselves, so there is no data we hold that we could access, correct or delete on your behalf. You can remove all local game data at any time by uninstalling the Game or clearing its data, and you can delete the Play Games data described in section 2 from your Play Games profile. If you have any question or request (for example under the GDPR), contact us at the address below; you can also lodge a complaint with your local data protection authority.
 
 ## 7. Changes to this policy
 
