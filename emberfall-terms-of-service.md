@@ -1,8 +1,10 @@
-# Terms of Service – Emberfall Online
+# Terms of Service – Cindermoor Online
 
-**Last updated:** November 25, 2026
+_Cindermoor Online was previously named Emberfall Online. The app, package name (com.MaarcoDev.emberfall) and your account are unchanged._
 
-These Terms of Service ("Terms") govern your use of **Emberfall Online** ("the Game"), an online multiplayer game developed by MaarcoDev ("we", "us"). By playing the Game you agree to these Terms. If you do not agree, do not use the Game.
+**Last updated:** December 10, 2026
+
+These Terms of Service ("Terms") govern your use of **Cindermoor Online** ("the Game"), an online multiplayer game developed by MaarcoDev ("we", "us"). By playing the Game you agree to these Terms. If you do not agree, do not use the Game.
 
 ## 1. Eligibility
 
@@ -10,7 +12,7 @@ You must be at least 13 years old to play. If you are under the age of majority 
 
 ## 2. Your account
 
-An account is created automatically when you start the Game. You are responsible for activity on your account. You may link it to your Google account to recover it on other devices. You may delete your account at any time (see the [Account and Data Deletion page](emberfall-account-deletion.md)).
+An account is created automatically when you start the Game. You are responsible for activity on your account. You may link it to your Google account to recover it on other devices. You may delete your account at any time (see the [Account and Data Deletion page](cindermoor-account-deletion.md)).
 
 ## 3. Code of conduct
 
@@ -48,7 +50,7 @@ The Game is provided "as is". To the maximum extent permitted by law, MaarcoDev 
 
 ## 9. Privacy
 
-Our [Privacy Policy](emberfall-privacy-policy.md) explains how we handle your data.
+Our [Privacy Policy](cindermoor-privacy-policy.md) explains how we handle your data.
 
 ## 10. Changes
 
