@@ -1,10 +1,12 @@
-# Privacy Policy – Emberfall Online
+# Privacy Policy – Cindermoor Online
 
-**Last updated:** November 26, 2026
+_Cindermoor Online was previously named Emberfall Online. The app, package name (com.MaarcoDev.emberfall) and your account are unchanged._
 
-This Privacy Policy explains how **Emberfall Online** ("the Game", "we", "us"), developed by MaarcoDev, collects, uses and protects information when you play the Game on Android.
+**Last updated:** December 10, 2026
 
-Emberfall Online is an online multiplayer game: to play, your device connects to our game servers, where you meet, chat and play with other players in real time.
+This Privacy Policy explains how **Cindermoor Online** ("the Game", "we", "us"), developed by MaarcoDev, collects, uses and protects information when you play the Game on Android.
+
+Cindermoor Online is an online multiplayer game: to play, your device connects to our game servers, where you meet, chat and play with other players in real time.
 
 ## 1. Who we are
 
@@ -45,7 +47,7 @@ Your **character name**, appearance, level, guild, online status and the message
 
 ## 5. Advertising
 
-Emberfall Online does **not** show any advertising and does not use advertising SDKs. We do not collect your device's advertising ID.
+Cindermoor Online does **not** show any advertising and does not use advertising SDKs. We do not collect your device's advertising ID.
 
 ## 6. Data sharing
 
@@ -62,7 +64,7 @@ Data is transmitted over encrypted connections (TLS). Character data is kept whi
 
 ## 8. Your rights and data deletion
 
-You can request access to, or deletion of, your data at any time from the in-game Settings or by following the instructions on the [Emberfall Online Account and Data Deletion page](emberfall-account-deletion.md), or by writing to **hoenngames@gmail.com**.
+You can request access to, or deletion of, your data at any time from the in-game Settings or by following the instructions on the [Cindermoor Online Account and Data Deletion page](cindermoor-account-deletion.md), or by writing to **hoenngames@gmail.com**.
 
 If you are in the EU/EEA or UK, you have the rights granted by the GDPR (access, rectification, erasure, restriction, portability and objection) and the right to lodge a complaint with your local data protection authority.
 
