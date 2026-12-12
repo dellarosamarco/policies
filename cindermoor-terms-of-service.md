@@ -2,7 +2,7 @@
 
 _Cindermoor Online was previously named Emberfall Online. The app, package name (com.MaarcoDev.emberfall) and your account are unchanged._
 
-**Last updated:** December 10, 2026
+**Last updated:** December 12, 2026
 
 These Terms of Service ("Terms") govern your use of **Cindermoor Online** ("the Game"), an online multiplayer game developed by MaarcoDev ("we", "us"). By playing the Game you agree to these Terms. If you do not agree, do not use the Game.
 
@@ -39,6 +39,8 @@ The Game contains virtual currency and items, some of which can be purchased wit
 ## 6. Online service
 
 The Game requires an internet connection. We work to keep servers online but do not guarantee uninterrupted service. We may update, rebalance, reset test servers, modify or discontinue the Game or any feature. During closed or open testing, progress may be wiped.
+
+**AI-controlled adventurers.** When few players are online, the world may also contain adventurers controlled by the game (AI). They explore and fight monsters like players do, but they never chat, trade, join parties, compete with you for loot or take part in purchases, and they are never counted in the number of players online.
 
 ## 7. Intellectual property
 
