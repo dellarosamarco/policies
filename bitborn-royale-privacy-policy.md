@@ -2,11 +2,11 @@
 
 **Last updated: December 14, 2026**
 
-This Privacy Policy explains how **BitBorn Royale: Survival Shooter** ("the game", "we"), Android package `com.MaarcoDev.bitborn3d`, handles information.
+This Privacy Policy explains how **BitBorn Royale: Survival Shooter** ("the game", "we"), Android package `com.MaarcoDev.bitbornroyale`, handles information.
 
 ## Data Controller
 
-- **Developer:** Scrolly Games (Marco Della Rosa)
+- **Developer:** MaarcoDev (Google Play developer account "Workout Master")
 - **Contact:** hoenngames@gmail.com
 - **Country:** Italy
 
