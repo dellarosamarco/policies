@@ -1,10 +1,10 @@
-# Privacy Policy for Cirrova Flight Simulator
+# Privacy Policy for Stratovela Flight Simulator
 
 **Last updated: December 17, 2026**
 
-This Privacy Policy explains how **Cirrova Flight Simulator** ("the Game", "we", "our") handles information when you play the game.
+This Privacy Policy explains how **Stratovela Flight Simulator** ("the Game", "we", "our") handles information when you play the game.
 
-Cirrova Flight Simulator is a paid single-player flight simulator for Android. It contains **no ads**, **no in-app purchases** and **no analytics**, and it works fully offline. Aircraft, airlines and airports in the Game are invented; it is made for entertainment, not for real flight training or navigation.
+Stratovela Flight Simulator is a paid single-player flight simulator for Android. It contains **no ads**, **no in-app purchases** and **no analytics**, and it works fully offline. Aircraft, airlines and airports in the Game are invented; it is made for entertainment, not for real flight training or navigation.
 
 ## Data Controller
 
