@@ -6,9 +6,10 @@ This Privacy Policy explains how the mobile app **Intelligence Quiz: Brain Games
 
 ## Summary
 
-- The App works **completely offline**.
-- We **do not collect, transmit, sell or share** any personal data.
+- The App can be played **completely offline**.
+- Your progress, profile and settings stay **on your device**. We do not sell or share any data.
 - The App contains **no ads, no analytics and no tracking**.
+- If the App crashes, it sends a **technical crash report** through Firebase Crashlytics (see below). Nothing else is sent.
 - The App offers **optional in-app purchases**, handled entirely by Google Play (see below).
 - There is **no account** and no sign-in.
 
@@ -19,7 +20,7 @@ To make the App work, some information is saved **only locally on your device** 
 - Game progress: levels, stars, records, XP, trophies, streaks, missions and IQ test results.
 - Preferences: the nickname and avatar you choose, language, theme, sound and vibration settings, and the time of the daily reminder.
 
-This data never leaves your device and we cannot access it. It is deleted when you clear the App's data or uninstall the App.
+This data never leaves your device and we cannot access it. Crash reports (see below) do not contain it. It is deleted when you clear the App's data or uninstall the App.
 
 ## Leaderboards and rivals
 
@@ -39,19 +40,30 @@ The App may request permission to show notifications (for the optional daily rem
 
 ## Children's privacy
 
-The App does not knowingly collect personal information from anyone, including children, because it collects no personal information at all.
+The App does not ask for or knowingly collect personal information such as names, email addresses, contacts or location from anyone, including children. The only data that leaves the device is the technical crash report described below.
 
 ## In-app purchases
 
 The App is free and everything in it can be played without paying. It offers optional purchases (for example the Pro upgrade and streak-freeze packs). Purchases are processed by **Google Play Billing**: we never see or store your payment details. Google Play tells the App on your device only which products you bought, so that it can unlock them; this information stays on your device and is not sent to us. Google processes purchase data under [Google's Privacy Policy](https://policies.google.com/privacy).
 
+## Crash reports
+
+From version 1.1.11 the Android App uses **Firebase Crashlytics**, a service of Google, to tell us when the App crashes so that we can fix it. When a crash or an unexpected error happens, the App sends a report the next time the device is online. A report contains:
+
+- the technical details of the error (the stack trace and the state of the App at that moment);
+- the App version, the device model, the Android version, the device language, free memory and storage, and whether the device was in the foreground;
+- the time of the crash;
+- a random **installation identifier** created by Crashlytics, used only to count how many installations are affected by the same problem.
+
+A report does **not** contain your nickname, your scores, your IQ test results, your purchases or anything you type in the App. We do not use crash reports for advertising or to build profiles, and we do not combine them with other data. Reports are processed by Google on our behalf under the [Firebase Data Processing Terms](https://firebase.google.com/terms/data-processing-terms) and kept for 90 days. The App does not use Firebase Analytics.
+
 ## Third-party services
 
-The App does not include third-party SDKs for advertising, analytics or tracking. When you download the App, Google Play may process data under [Google's Privacy Policy](https://policies.google.com/privacy).
+The App does not include third-party SDKs for advertising, analytics or tracking. The only third-party SDK that sends data is Firebase Crashlytics, described above. When you download the App, Google Play may process data under [Google's Privacy Policy](https://policies.google.com/privacy).
 
 ## Data deletion
 
-Since all data is stored only on your device, you can delete it at any time by clearing the App's storage in your device settings or by uninstalling the App.
+Your progress and settings are stored only on your device: you can delete them at any time by clearing the App's storage in your device settings or by uninstalling the App. Clearing the storage or reinstalling also resets the Crashlytics installation identifier. Crash reports are deleted automatically after 90 days; you can also ask us to delete them using the contact below.
 
 ## Changes to this policy
 
