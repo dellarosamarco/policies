@@ -17,7 +17,7 @@ The game is a simulation. All in‑game "Bitcoin", money, prices, markets and ot
 
 ## 3. Purchase and refunds
 
-The game is sold as a paid app through Google Play. Payments, refunds and price changes are handled by Google Play according to its own policies. There are no in‑app purchases.
+The game is sold as a paid app through Google Play. It also offers optional in‑app purchases (one‑time items and virtual cash packs) and an optional auto‑renewing subscription (Miner Pro, weekly or monthly), which renews until you cancel it in Google Play under *Payments & subscriptions*. Payments, refunds, renewals and price changes are handled by Google Play according to its own policies. Everything you buy is a virtual in‑game benefit with no real‑world value.
 
 ## 4. Acceptable use
 
