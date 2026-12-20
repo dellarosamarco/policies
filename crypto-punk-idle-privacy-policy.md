@@ -1,10 +1,10 @@
 # Privacy Policy for Crypto Punk Idle
 
-**Last updated: November 19, 2026**
+**Last updated: December 20, 2026**
 
 This Privacy Policy explains how **Crypto Punk Idle** ("the Game", "we", "our") collects, uses, stores, and shares information when you play the game.
 
-Crypto Punk Idle is a pixel-art crypto-mining idle game for Android. All cryptocurrencies, prices, and markets in the Game are simulated: the Game does not mine, buy, sell, or hold any real cryptocurrency and has no connection to real wallets or exchanges. The Game works offline; the optional online features (cloud save and global leaderboard) use Google Firebase. When an internet connection is available, the Game also sends usage statistics and crash reports (see "Usage analytics and crash reports" below).
+Crypto Punk Idle is a pixel-art crypto-mining idle game for Android. All cryptocurrencies, prices, and markets in the Game are simulated: the Game does not mine, buy, sell, or hold any real cryptocurrency and has no connection to real wallets or exchanges. The Game works offline; the optional online features (cloud save, optional account sign-in and global leaderboard) use Google Firebase. When an internet connection is available, the Game also sends usage statistics and crash reports (see "Usage analytics and crash reports" below).
 
 The Game is a paid app. It contains **no ads** and **no in-app purchases**. It uses **Firebase Analytics** and **PostHog** for pseudonymous usage statistics and **Firebase Crashlytics** for crash reports; none of these are used for advertising, and the advertising ID is not collected.
 
@@ -20,7 +20,16 @@ The Game is a paid app. It contains **no ads** and **no in-app purchases**. It u
 
 The Game stores your progress on your device (money, hardware, upgrades, room items, coins, goals, fork tokens, daily bonus and missions, player name, and settings).
 
-When an internet connection is available, a copy of this progress is also saved in **Google Firebase Cloud Firestore**, linked to an **anonymous Firebase account identifier** (UID) created automatically by **Firebase Authentication**. We do not ask for your name, e-mail address, phone number, or password.
+When an internet connection is available, a copy of this progress is also saved in **Google Firebase Cloud Firestore**, linked to an **anonymous Firebase account identifier** (UID) created automatically by **Firebase Authentication**. Playing as a guest requires no name, e-mail address, phone number, or password.
+
+### 1a. Optional account (Settings → ACCOUNT)
+
+If you choose to sign in, so that your progress follows you to a new phone or tablet, your cloud save is linked to that account instead of the anonymous one:
+
+- **Sign in with Google:** Firebase Authentication receives from Google your **e-mail address**, a Google account identifier and, if provided by Google, your name and profile picture. The Game only uses the account to identify your save and shows your e-mail address in the ACCOUNT menu.
+- **E-mail and password:** Firebase Authentication stores your **e-mail address** and a securely hashed password (we never see your password). Firebase may send you e-mails only to reset your password when you ask for it.
+
+Signing in is optional. Your e-mail address is never shown to other players, never added to the leaderboard, never sent to Firebase Analytics, Crashlytics or PostHog, and never used for marketing. You can sign out at any time (Settings → ACCOUNT → SIGN OUT): your progress stays on the device and in the account.
 
 ### 2. Leaderboard data
 
@@ -71,7 +80,7 @@ We use information only to:
 
 ## Legal Bases Under the GDPR
 
-- **performance of a contract (Art. 6(1)(b))** to provide the Game, cloud saves, and the leaderboard;
+- **performance of a contract (Art. 6(1)(b))** to provide the Game, cloud saves, the optional account you sign in with, and the leaderboard;
 - **legitimate interests (Art. 6(1)(f))** for security and abuse prevention, and for usage analytics (PostHog and Firebase Analytics) and crash reporting, in our interest in understanding how the Game is used, improving it, and keeping it stable; you have the right to object to this processing at any time by e-mailing **hoenngames@gmail.com**;
 - **legal obligations (Art. 6(1)(c))** where processing is required by law.
 
@@ -79,7 +88,7 @@ We use information only to:
 
 We share information only with the providers needed to operate the Game:
 
-- **Google Firebase** — Authentication (anonymous), Cloud Firestore, Analytics, and Crashlytics — [firebase.google.com/support/privacy](https://firebase.google.com/support/privacy)
+- **Google Firebase** — Authentication (anonymous, Google and e-mail sign-in), Cloud Firestore, Analytics, and Crashlytics — [firebase.google.com/support/privacy](https://firebase.google.com/support/privacy)
 - **Google Play** — distribution and purchase of the Game — [policies.google.com/privacy](https://policies.google.com/privacy)
 - **PostHog, Inc. (USA)** — product analytics — [posthog.com/privacy](https://posthog.com/privacy)
 
@@ -93,18 +102,19 @@ Google may process data outside your country. Where required, transfers are prot
 
 ## Data Security
 
-Data is transmitted over encrypted connections (HTTPS/TLS) and protected by Firebase Authentication and Firestore security rules, which only allow each anonymous account to write its own save and leaderboard entry. No electronic system can be guaranteed to be completely secure.
+Data is transmitted over encrypted connections (HTTPS/TLS) and protected by Firebase Authentication and Firestore security rules, which only allow each account to read and write its own save and leaderboard entry. No electronic system can be guaranteed to be completely secure.
 
 ## Data Retention
 
 - **Local data** stays on your device until you clear the app's storage or uninstall the Game.
-- **Cloud save and leaderboard data** are kept while your anonymous account is in use or until you request deletion.
+- **Cloud save and leaderboard data** are kept while your account (anonymous or signed-in) is in use or until you request deletion.
+- **Account data** (e-mail address and sign-in details of an optional account) is kept until you request deletion of the account.
 - **PostHog analytics events** are kept for up to 12 months and then deleted automatically (or anonymised/aggregated).
 - **Firebase Analytics and Crashlytics data** are kept according to Firebase retention settings.
 
 ## Data Deletion
 
-You can request deletion of your cloud save, leaderboard entry, and anonymous account by e-mailing **hoenngames@gmail.com**. We delete the data within 30 days. Full instructions are available here: [Crypto Punk Idle — Account and Data Deletion](https://github.com/dellarosamarco/policies/blob/main/crypto-punk-idle-account-deletion.md).
+You can request deletion of your cloud save, leaderboard entry, and account (anonymous or signed-in, including its e-mail address) by e-mailing **hoenngames@gmail.com**. We delete the data within 30 days. Full instructions are available here: [Crypto Punk Idle — Account and Data Deletion](https://github.com/dellarosamarco/policies/blob/main/crypto-punk-idle-account-deletion.md).
 
 ## Your Rights
 
