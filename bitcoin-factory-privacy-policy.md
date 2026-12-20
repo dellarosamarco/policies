@@ -1,11 +1,11 @@
 # Bitcoin Factory: Crypto Farm – Privacy Policy
 
-**Effective date:** November 16, 2026
+**Effective date:** December 19, 2026
 **App:** Bitcoin Factory: Crypto Farm (Android package com.dellarosa.bitcoin_factory)
 **Developer:** Marco Della Rosa
 **Contact:** [marcodellarosa90@gmail.com](mailto:marcodellarosa90@gmail.com)
 
-This Privacy Policy explains how Bitcoin Factory: Crypto Farm ("the app", "the game", "we") handles information. In short: **the game does not collect, transmit, share or sell any personal data.** It has no advertising, no analytics, no crash reporting services, no accounts and no in‑app purchases.
+This Privacy Policy explains how Bitcoin Factory: Crypto Farm ("the app", "the game", "we") handles information. In short: **the game does not collect, transmit, share or sell any personal data.** It has no advertising, no analytics, no crash reporting services and no accounts. Optional in‑app purchases are handled by Google Play (see section 4).
 
 ---
 
@@ -23,9 +23,15 @@ You can delete it at any time by clearing the app data in your device settings o
 
 The app does not request your name, e‑mail address, phone number, contacts, location, photos, files, camera or microphone. It does not use the advertising ID and it does not include third‑party SDKs for advertising, analytics or tracking. The game does not require an internet connection to be played.
 
-## 4. Purchase of the app
+## 4. Purchases
 
-Bitcoin Factory is a paid app. The purchase is processed entirely by **Google Play** under Google's own terms and privacy policy. We never receive your payment details. Google may provide us with aggregated, anonymous sales and installation statistics through the Google Play Console.
+Bitcoin Factory is a paid app. It also offers **optional in‑app purchases** (one‑time items such as the Starter pack, Double income, Night shift and the Cash briefcase) and an **optional auto‑renewing subscription** (Miner Pro, weekly or monthly). The game can be played in full without buying any of them.
+
+All purchases are processed entirely by **Google Play** (Google Play Billing) under Google's own terms and privacy policy. We never receive your name, e‑mail address or payment details. To unlock what you bought, the app asks Google Play on your device which of these products your Google account owns; that answer (product identifier and purchase status) is used only on your device and is stored locally together with your game progress. It is not sent to us or to anyone else.
+
+Subscriptions renew automatically until cancelled. You can manage or cancel a subscription at any time in the Google Play app under *Payments & subscriptions*; refunds follow Google Play's refund policy. Purchases need an internet connection; the rest of the game works offline.
+
+Google may provide us with aggregated, anonymous sales and installation statistics through the Google Play Console.
 
 ## 5. Sharing
 
