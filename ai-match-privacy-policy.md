@@ -1,6 +1,6 @@
 # AI Match – Privacy Policy
 
-*Last updated: November 23, 2026*
+*Last updated: December 20, 2026*
 
 This policy explains what data the AI Match app ("AI Match", "we") processes, why, and your rights. The data controller is **Marco Della Rosa**, contact: [hoenngames@gmail.com](mailto:hoenngames@gmail.com).
 
@@ -16,18 +16,22 @@ AI Match does not require an account. We do not ask for your e-mail, phone numbe
 - **Game data**: coin balance, daily usage counters (free messages, likes) and purchase records are stored on our server so coins cannot be lost or faked. Matches, interest levels and settings are stored on your device.
 - **App integrity**: we use Firebase App Check (Google Play Integrity) to confirm requests come from the genuine app.
 - **Reports**: when you long-press a message and report it, the message and the reason are stored on your device and the message is removed from the chat. You can also send reports to us by e-mail.
+- **Usage statistics**: since version 1.0.3 the app uses Google Analytics for Firebase to count how the game is used: app opens, onboarding completed (with the age you entered), swipes, matches (with the character's ID), number of messages sent (never their text), shop views and purchase steps (with the product ID). Analytics also receives technical data such as device model, Android version, language, country and an app-instance ID. The advertising ID is not collected and the data is not used for ads.
+- **Reminders**: at most one notification a day is scheduled on your device by the app itself, if you allow notifications. No push token is sent to our server.
 - **Purchase data**: Google Play handles payments. Our server receives the purchase token to verify it with Google Play and add coins. We never receive your payment card details.
 
 ## 2. Why we process it
 
 - To provide the game you request: AI replies, photos, voice notes, matches and coins (performance of a contract).
 - To keep the service safe, verify purchases and prevent abuse (legitimate interest).
+- To understand how the game is used and improve it, with aggregated usage statistics (legitimate interest).
 
 We do not sell your data, we do not show ads and we do not use your conversations to train AI models.
 
 ## 3. Service providers
 
 - **Google Cloud / Firebase** (Google LLC): anonymous authentication, Cloud Functions, Firestore database and Cloud Storage, hosted in the EU (europe-west1), and App Check.
+- **Google Analytics for Firebase** (Google LLC): usage statistics, with advertising features and advertising ID collection turned off.
 - **Google Vertex AI / Gemini** (Google LLC): generates the characters' replies, photos and voice notes. Under Google Cloud terms, this data is not used to train Google's models.
 - **Google Play**: payments.
 
