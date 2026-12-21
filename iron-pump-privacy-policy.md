@@ -1,7 +1,7 @@
 # Privacy Policy — Iron Pump: Gym Idle Tycoon
 
-**Last updated:** November 28, 2026
-**App:** Iron Pump: Gym Idle Tycoon (Android package `com.MaarcoDev.ironpump`)
+**Last updated:** December 21, 2026
+**App:** Iron Pump: Gym Idle Tycoon (Android package `com.MaarcoDev.ironpumpgym`)
 **Developer:** MaarcoDev
 **Contact:** hoenngames@gmail.com
 
