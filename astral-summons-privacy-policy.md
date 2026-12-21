@@ -1,7 +1,7 @@
 # Privacy Policy — Astral Summons: AFK Hero Gacha
 
-**Last updated:** November 28, 2026
-**App:** Astral Summons: AFK Hero Gacha (Android package `com.MaarcoDev.astralsummons`)
+**Last updated:** December 21, 2026
+**App:** Astral Summons: AFK Hero Gacha (Android package `com.MaarcoDev.astralsummonsafk`)
 **Developer:** MaarcoDev
 **Contact:** hoenngames@gmail.com
 
