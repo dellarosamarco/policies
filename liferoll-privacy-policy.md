@@ -1,8 +1,8 @@
 # Privacy Policy – LifeRoll: Life Simulator
 
-**Last updated:** November 19, 2026
+**Last updated:**  22 December 2026
 
-This Privacy Policy explains how **LifeRoll: Life Simulator** ("the Game", "we", "us"), developed by MaarcoDev (Google Play developer account "Workout Master"), handles information when you play the Game.
+This Privacy Policy explains how **LifeRoll: Life Simulator** ("the Game", "we", "us"), developed by MaarcoDev (Google Play developer account "Workout Master"; also on the Apple App Store), handles information when you play the Game.
 
 ## 1. Who we are
 
@@ -16,7 +16,7 @@ The Game can be played **offline** and does **not** require an account. We do **
 | Data | Purpose | Where it is stored / processed |
 |---|---|---|
 | Game progress (your simulated lives and save slots, family tree, achievements and ribbons, challenges, currency, settings, language). Characters are fictional and randomly generated; no real personal data is required | Saving your progress | Only locally on your device |
-| Purchase confirmations (product ID, purchase token, order status) | Delivering and restoring in-app purchases | Google Play Billing |
+| Purchase confirmations (product ID, purchase token, order status) | Delivering and restoring in-app purchases | Google Play Billing (Android) or Apple In-App Purchase (iOS) |
 | Usage analytics: a random device identifier, gameplay and usage events, device and app information, IP address (used for approximate location) | Understanding how the Game is played and improving it | PostHog (USA) |
 
 **Usage analytics (PostHog).** The Game uses PostHog, a product analytics service. It sends:
@@ -29,7 +29,7 @@ The Game can be played **offline** and does **not** require an account. We do **
 
 There is **no session replay or screen recording**, and no names, email or advertising ID are sent. Events are linked only to the random identifier above; no personal profile is created in PostHog.
 
-Payments are processed entirely by Google Play. We never receive or store your payment card details.
+Payments are processed entirely by Google Play or the Apple App Store. We never receive or store your payment card details.
 
 ## 3. How we use information
 
@@ -47,11 +47,12 @@ The Game may show optional **local notifications** (for example when your daily 
 
 ## 5. In-app review
 
-The Game may ask you to rate it using the Google Play In-App Review API. The review is handled entirely by Google Play; we do not receive your identity.
+The Game may ask you to rate it using the in-app review prompt of the store. The review is handled entirely by Google Play or the App Store; we do not receive your identity.
 
 ## 6. Third-party services
 
 - Google Play / Google Play Billing / In-App Review: https://policies.google.com/privacy
+- Apple App Store / In-App Purchase (iOS): https://www.apple.com/legal/privacy/
 - PostHog, Inc. (USA) — product analytics — https://posthog.com/privacy
 
 PostHog, Inc. is based in the USA and analytics data is stored in PostHog's US cloud. These transfers are protected by the European Commission's Standard Contractual Clauses (included in PostHog's Data Processing Agreement) and, where applicable, the EU-U.S. Data Privacy Framework.
