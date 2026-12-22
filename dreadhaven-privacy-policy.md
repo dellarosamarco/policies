@@ -1,7 +1,7 @@
 # Privacy Policy – Dreadhaven: Horror Escape
 
-**Last updated:** 20 November 2026
-**App:** Dreadhaven: Horror Escape (Android package `com.maarcodev.dreadhaven`)
+**Last updated:** 22 December 2026
+**App:** Dreadhaven: Horror Escape (Android package and iOS bundle `com.maarcodev.dreadhaven`)
 **Contact:** [hoenngames@gmail.com](mailto:hoenngames@gmail.com)
 
 This Privacy Policy explains how Hoenn Games ("we", "us") handles information in **Dreadhaven: Horror Escape** (the "App" or the "game").
@@ -27,7 +27,7 @@ The game may use the device vibration (haptics) and motion sensor (optional gyro
 
 ## 4. Third parties
 
-The game is distributed through Google Play. When you download it, Google processes data under its own [Privacy Policy](https://policies.google.com/privacy). The game may show the standard Google Play in-app review prompt; this is handled entirely by Google Play and we receive no personal data from it. The game itself contains no third-party services that collect data.
+The game is distributed through Google Play and the Apple App Store. When you download it, Google or Apple processes data under its own privacy policy ([Google](https://policies.google.com/privacy), [Apple](https://www.apple.com/legal/privacy/)). The game may show the standard in-app review prompt of the store; this is handled entirely by Google Play or the App Store and we receive no personal data from it. The game itself contains no third-party services that collect data.
 
 ## 5. Children
 
