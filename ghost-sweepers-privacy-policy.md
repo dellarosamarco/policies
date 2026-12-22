@@ -1,6 +1,6 @@
 # Privacy Policy for Ghost Sweepers
 
-**Last updated: December 7, 2026**
+**Last updated: December 22, 2026**
 
 This Privacy Policy explains how **Ghost Sweepers** ("the game", "we"), Android package `com.scrollygames.ghostsweepers`, handles information.
 
@@ -16,7 +16,7 @@ Ghost Sweepers is a single-player game that plays fully offline. It is a paid ga
 
 ## Information stored on your device
 
-Your game progress (unlocked heroes, weapons and relics, souls, gems, achievements, statistics, settings, language and a random install identifier used for game-balance experiments) is saved only on your device. It is not sent to us. Uninstalling the game or clearing its data deletes it; the in-game Settings also let you delete it.
+Your game progress (unlocked heroes, weapons and relics, souls, gems, achievements, statistics, settings, language and a random install identifier used for game-balance experiments) is saved only on your device. It is not sent to us. To delete it, clear the game's data in the Android settings or uninstall the game. If you use Android's own device backup, Google may keep a copy of the progress in your Google account; you manage that backup in your device settings, and we cannot access it.
 
 ## Payments
 
@@ -24,7 +24,7 @@ Purchases are handled entirely by Google Play. We never receive or store your pa
 
 ## Information we do not collect
 
-We do not collect your name, email address, contacts, location, photos, device identifiers for advertising, or any other personal data. The game contains no advertising and no third-party analytics or tracking SDKs.
+We do not collect your name, email address, contacts, location, photos, device identifiers for advertising, or any other personal data. The game contains no advertising. The app package includes Google Firebase libraries prepared for possible future online features, but in this version they are not configured and never started, so they send no data.
 
 ## Children
 
