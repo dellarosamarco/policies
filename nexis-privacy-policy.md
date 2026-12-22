@@ -1,6 +1,6 @@
 # Privacy Policy for Nexis
 
-**Last updated: November 19, 2026**
+**Last updated: December 22, 2026**
 
 This Privacy Policy explains how **Nexis: Notes, Tasks & Planner** ("Nexis", "we", "our") collects, uses, stores, and shares information when you use the app.
 
@@ -52,9 +52,19 @@ The microphone is used only while you are recording a voice memo. The camera and
 Nexis stores some data only on your device, such as:
 
 - app preferences (theme, accent color, text size, navigation bar layout, start page, library view);
-- an offline cache of your content and of images you have already viewed, so the app can work without a connection.
+- an offline cache of your content and of images you have already viewed, so the app can work without a connection;
+- photos and audio you send in a chat while offline, kept only until they are uploaded or you delete them;
+- reminders: task reminders and the optional daily reminder are scheduled by your device. They are not sent from a server. The daily reminder is off until you turn it on.
 
-### 5. Usage analytics and crash reports
+### 5. Google Drive backup (optional)
+
+If you have Premium and turn on Google Drive backup, Nexis asks for your permission and saves backup copies of your content in a hidden app folder of **your own Google Drive** (`drive.appdata` permission). With this permission Nexis can only see the files it created there: it cannot see, change or delete any other file in your Drive. Nexis keeps the 7 most recent backups and deletes older ones. The copies stay in your Drive until you remove them from your Google Drive settings (Manage apps, Nexis, delete hidden app data). Deleting your Nexis account does not delete backups stored in your Drive.
+
+### 6. "Our other apps" list
+
+The app can show a list of other apps by the same developer. The list is a public file downloaded from GitHub (GitHub, Inc.), which receives your IP address as with any download. Nexis sends no other information about you, and the list is not based on your content or behaviour. Opening an app takes you to Google Play.
+
+### 7. Usage analytics and crash reports
 
 Nexis sends **usage statistics and crash reports** automatically. Nexis does **not** ask for consent for this, and there is currently **no in-app setting** to turn it off (see "How to Stop Analytics" below).
 
@@ -63,7 +73,7 @@ Nexis sends **usage statistics and crash reports** automatically. Nexis does **n
 **Usage analytics (PostHog).** We also use **PostHog** (PostHog, Inc., USA) for product analytics. PostHog processes:
 
 - a **random device identifier** created by the PostHog software when the app is first started; it is not the advertising ID and is not linked to your account, name or e-mail address;
-- **usage events**: the app being installed, updated, opened and sent to the background; screens opened; items created (notes, tasks, lists, spreadsheets, habits — only the type of item, never its content); tasks completed, habits checked and reminders set; the welcome pages viewed or skipped; account created or guest account linked (only the method: e-mail, Google, Apple or guest); features used (for example attachments by type, content shared into Nexis, chats created, import and export); Premium screen views and purchases or subscriptions (product ID, price and currency); rating prompts; reminders opened from a notification; and error codes (where the error happened and a short technical code);
+- **usage events**: the app being installed, updated, opened and sent to the background; screens opened; items created (notes, tasks, lists, spreadsheets, habits — only the type of item, never its content); tasks completed, habits checked and reminders set; the welcome pages viewed or skipped; account created or guest account linked (only the method: e-mail, Google, Apple or guest); features used (for example attachments by type, content shared into Nexis, chats created, import and export); Premium screen views, purchase attempts and their result (completed, pending, cancelled, failed with a technical code, or restored), with product ID, price and currency; the daily reminder turned on or off; rating prompts; reminders opened from a notification; and error codes (where the error happened and a short technical code);
 - two **account properties** used to group users: whether you use a guest account and whether you have Premium;
 - **device and app information** added automatically: device manufacturer and model, operating system and version, app version and build, language, screen size, time zone and network type;
 - your **IP address**, which PostHog uses to derive an **approximate location** (country, region, city).
@@ -93,6 +103,8 @@ Usage analytics (Google Analytics for Firebase and PostHog) and crash reports ar
 We do not sell your personal data and we do not share it with third parties for their own purposes.
 
 Your data is processed by our service provider **Google Firebase** (Google LLC / Google Ireland Ltd.) for authentication, database, file storage, analytics (Google Analytics for Firebase), and crash reporting (Crashlytics). Google acts as a data processor on our behalf. More information: https://firebase.google.com/support/privacy
+
+If you use Google Drive backup, the backup files are stored by **Google** in your own Drive, under your agreement with Google.
 
 Usage analytics are also processed by **PostHog, Inc.** (USA) — product analytics — https://posthog.com/privacy
 
