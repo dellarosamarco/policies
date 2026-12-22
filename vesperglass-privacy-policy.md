@@ -1,11 +1,11 @@
-# Privacy Policy – Vesperglass
+# Privacy Policy – Pixel Parry
 
-**Last updated:** December 6, 2026
-**App:** Vesperglass (Android package `com.MaarcoDev.vesperglass`)
+**Last updated:** December 22, 2026
+**App:** Pixel Parry, called "Vesperglass" until December 2026 (Android package `com.MaarcoDev.vesperglass`)
 **Developer:** MaarcoDev (Google Play developer account "Workout Master")
 **Contact:** [hoenngames@gmail.com](mailto:hoenngames@gmail.com)
 
-This Privacy Policy explains how **Vesperglass** ("the Game", "we", "us"), developed by MaarcoDev, handles information when you play the Game.
+This Privacy Policy explains how **Pixel Parry** ("the Game", "we", "us"), developed by MaarcoDev, handles information when you play the Game.
 
 **In short: the Game itself does not collect personal data. The only online feature is optional: Google Play Games achievements.**
 
@@ -14,9 +14,11 @@ This Privacy Policy explains how **Vesperglass** ("the Game", "we", "us"), devel
 - No in-app purchases. The Game is a one-time paid download.
 - The Game works completely offline and does not need an internet connection.
 
-## 1. Data stored only on your device
+## 1. Data stored on your device
 
-Your game progress and settings (save slots, explored map, unlocked abilities, upgrades, collectibles, difficulty, controls layout, sound, vibration and language settings) are saved **only on your device**. We cannot see or access this data. It is deleted when you uninstall the Game or clear its data from your device settings.
+Your game progress and settings (save slots, explored map, unlocked abilities, upgrades, collectibles, difficulty, controls layout, sound, vibration and language settings) are saved on your device. We cannot see or access this data. It is deleted when you uninstall the Game or clear its data from your device settings.
+
+If Android backup is turned on in your device settings, Android may include your saves and settings in the backup of your own Google Account, so that you can restore them on a new device. That backup is made by Android and belongs to you: we cannot see it, and you can turn it off or delete it in your device settings.
 
 ## 2. Data we collect
 
