@@ -1,6 +1,6 @@
 # Privacy Policy – Ragdoll Lab: Physics Sandbox
 
-**Last updated:** November 19, 2026
+**Last updated:** December 22, 2026
 
 This Privacy Policy explains how **Ragdoll Lab: Physics Sandbox** ("the Game", "we", "us"), developed by MaarcoDev (Google Play developer account "Workout Master"), handles information when you play the Game.
 
@@ -17,6 +17,7 @@ The Game can be played **offline** and does **not** require an account. We do **
 |---|---|---|
 | Game progress (unlocked items and maps, saved scenes, challenge progress, currency, missions, achievements, settings, language) | Saving your progress | Only locally on your device |
 | Purchase confirmations (product ID, purchase token, order status) | Delivering and restoring in-app purchases | Google Play Billing |
+| Weekly challenge score, only if you are signed in to Google Play Games | Showing your score on the weekly leaderboard | Google Play Games Services |
 | Usage analytics: random device identifier, gameplay and usage events, device and app information, IP address (used for approximate location) | Understanding how the Game is used and improving it | PostHog, Inc. (US cloud) |
 
 Payments are processed entirely by Google Play. We never receive or store your payment card details.
@@ -31,6 +32,10 @@ The Game uses **PostHog** (PostHog, Inc., USA) for product analytics. Analytics 
 - **Your IP address**, which PostHog receives when events are sent and uses to derive an **approximate location** (country, region, city).
 
 The Game does **not** use session replay and does **not** record your screen. Events never contain your name, email, scene names, free text, photos or advertising ID. The Game does not call PostHog's "identify" function, so events are linked only to the random device identifier and **no person profile** is created.
+
+### Google Play Games
+
+If you are signed in to **Google Play Games** on your device, your best score in the weekly challenge is sent to Google Play Games Services and shown on the leaderboard with your Play Games profile. Google handles the sign-in and the profile: the Game does not store your Play Games name or player ID and does not send them to PostHog. If you are not signed in, no score is sent and the rest of the Game works the same. You can manage or delete your Play Games data in the Google Play Games app.
 
 ## 3. How we use information
 
@@ -59,7 +64,7 @@ The Game may ask you to rate it using the Google Play In-App Review API. The rev
 
 ## 7. Third-party services
 
-- Google Play / Google Play Billing / In-App Review: https://policies.google.com/privacy
+- Google Play / Google Play Billing / In-App Review / Google Play Games Services: https://policies.google.com/privacy
 - PostHog, Inc. (USA) – product analytics: https://posthog.com/privacy
 
 ### International transfers
