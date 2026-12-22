@@ -36,7 +36,7 @@ Automatic cloud backup can be turned off in **Settings → Cloud save**. The ano
 **Usage analytics (PostHog).** The app sends pseudonymous usage events to PostHog (PostHog, Inc., USA):
 
 - **Random device identifier** created by the PostHog SDK. It is not the advertising ID and is not linked to your name, e‑mail or Player ID.
-- **Game events:** app installed, updated, opened and sent to the background; screens and sheets opened (shop, upgrades, missions, collection, ascension, settings); merges (counted in batches); tutorial steps; new eras reached and new items discovered; ascensions (stars earned, number of ascensions, highest item tier); features used; achievements; daily rewards; shop and offer views; completed purchases and subscriptions (product ID, price, currency); rating prompts shown; notifications opened; and a few game statistics (best era, number of ascensions, whether you are a premium/VIP player).
+- **Game events:** app installed, updated, opened and sent to the background; screens and sheets opened (shop, upgrades, missions, collection, ascension, settings); merges (counted in batches); tutorial steps, including when the tutorial is skipped; new eras reached and new items discovered; ascensions (stars earned, number of ascensions, highest item tier); features used; achievements; daily rewards; shop and offer views; completed purchases and subscriptions (product ID, price, currency); purchases that were started, cancelled, failed or are pending (product ID); rating prompts shown; notifications opened; and a few game statistics (best era, number of ascensions, whether you are a premium/VIP player).
 - **Device and app information:** device manufacturer and model, OS and version, app version and build, language/locale, screen size, time zone, network type and mobile operator name.
 - **IP address and approximate location:** PostHog receives your IP address as part of the connection. The app asks PostHog **not to derive a location** from it. This request does not cover the first events sent when the app is started for the first time, nor those sent after *Delete all my data* until the next start: from these, PostHog may derive an **approximate location** (such as country and city). The app never asks for the location permission and never receives your precise location.
 
@@ -52,7 +52,7 @@ The app uses Google Play Games for achievements and a leaderboard. If you have a
 
 ## 4. In‑app purchases
 
-Purchases are processed entirely by **Google Play**. We never receive your payment details. The app only receives a purchase confirmation (product and order/purchase identifier) to deliver the item. The product ID, price and currency of completed purchases are also sent to PostHog (see section 3).
+Purchases are processed entirely by **Google Play**. We never receive your payment details. The app only receives a purchase confirmation (product and order/purchase identifier) to deliver the item. The product ID, price and currency of completed purchases, and the product ID of purchases that were started, cancelled, failed or are pending, are also sent to PostHog (see section 3).
 
 ## 5. Notifications
 
