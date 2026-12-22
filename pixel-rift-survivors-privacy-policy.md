@@ -1,10 +1,10 @@
 # Privacy Policy for Pixel Rift: Survivors
 
-**Last updated: November 19, 2026**
+**Last updated: December 22, 2026**
 
 This Privacy Policy explains how **Pixel Rift: Survivors** ("Pixel Rift", "the Game", "we", "our") collects, uses, stores, and shares information when you play the game.
 
-Pixel Rift: Survivors is a pixel-art roguelite action game for Android. The game works offline; online features such as cloud saves, leaderboards, purchases, advertising, analytics, and crash reporting use third-party services.
+Pixel Rift: Survivors is a pixel-art roguelite action game for Android. The game works offline; online features such as cloud saves, leaderboards, purchases, achievements, analytics, and crash reporting use third-party services.
 
 ## Data Controller
 
@@ -60,9 +60,15 @@ PostHog is used **without session replay or any recording of your screen**, and 
 
 ### 6. Advertising
 
-The Game shows ads through **Google AdMob** (optional rewarded ads and limited interstitial ads). AdMob may process the **advertising ID**, IP address, and device information to show and measure ads and, if you consent, to personalise them.
+The Game does **not** show ads and does not include an advertising SDK. It does not request or read the **advertising ID**: the related Android permissions are removed from the app.
 
-Players with an active Rift Pass subscription or the Remove Ads purchase do not see interstitial ads.
+### 7. Google Play Games Services
+
+On Android the Game can connect to **Google Play Games Services** to unlock Play Games achievements and submit scores to Play Games leaderboards. If you are signed in to Play Games, Google may sign you in automatically. The Game sends Google the achievements you unlocked and your scores, linked by Google to your Play Games profile. You can sign out or manage this data in the Google Play Games app and in your Google Account. The Game works the same without it.
+
+### 8. Notifications
+
+Reminders (for example the free chest or the daily missions) are **local notifications** scheduled on your device. They are optional: you can turn them off in **Settings** or in the Android settings.
 
 ## Consent and usage statistics
 
@@ -71,8 +77,6 @@ Players with an active Rift Pass subscription or the Remove Ads purchase do not 
 - **Everywhere**: you can switch **Settings → Privacy → Usage statistics** on or off at any time. The same switch controls both Firebase Analytics and PostHog, and a new choice applies straight away.
 
 Uninstalling the Game stops all collection. Clearing the app's storage or reinstalling the Game creates a new random PostHog identifier. You can also e-mail **hoenngames@gmail.com** to object to analytics or to ask us to delete your analytics data.
-
-You can also reset or delete your advertising ID from your Android device settings.
 
 ## Why We Process Data
 
@@ -83,7 +87,7 @@ We use information to:
 3. validate purchases, restore entitlements, and prevent fraud;
 4. fix crashes and improve the Game, including understanding how the Game is used, measuring how many players come back, and finding where players get stuck or stop playing (usage analytics are never used for advertising and never sold);
 5. run game-balance experiments through Remote Config;
-6. show advertising that keeps the Game free to play;
+6. unlock achievements and submit scores in Google Play Games;
 7. comply with legal obligations.
 
 ## Legal Bases Under the GDPR
@@ -91,7 +95,7 @@ We use information to:
 Where the GDPR applies, processing may rely on:
 
 - **performance of a contract (Art. 6(1)(b))** to provide the Game, cloud saves, leaderboards, and purchases;
-- **consent (Art. 6(1)(a))** for usage analytics (PostHog and Firebase Analytics) in the EEA, UK, and Switzerland, for personalised advertising, and where otherwise required; you can withdraw consent at any time in **Settings → Privacy → Usage statistics**;
+- **consent (Art. 6(1)(a))** for usage analytics (PostHog and Firebase Analytics) in the EEA, UK, and Switzerland, and where otherwise required; you can withdraw consent at any time in **Settings → Privacy → Usage statistics**;
 - **legitimate interests (Art. 6(1)(f))** for security, fraud prevention, and crash reporting;
 - **legal obligations (Art. 6(1)(c))** where processing is required by law.
 
@@ -99,8 +103,8 @@ Where the GDPR applies, processing may rely on:
 
 We share information only as needed to operate the Game with:
 
-- **Google Firebase** — Authentication (anonymous), Cloud Firestore, Cloud Functions, Analytics, Crashlytics, Remote Config — [firebase.google.com/support/privacy](https://firebase.google.com/support/privacy)
-- **Google AdMob** — advertising — [policies.google.com/technologies/ads](https://policies.google.com/technologies/ads)
+- **Google Firebase** — Authentication (anonymous), Cloud Firestore, Cloud Functions, Analytics, Crashlytics, Remote Config, App Check (checks that the app is genuine) — [firebase.google.com/support/privacy](https://firebase.google.com/support/privacy)
+- **Google Play Games Services** — achievements and leaderboards — [policies.google.com/privacy](https://policies.google.com/privacy)
 - **Google Play** — distribution, billing, and purchase validation — [policies.google.com/privacy](https://policies.google.com/privacy)
 - **PostHog, Inc. (USA)** — product analytics — [posthog.com/privacy](https://posthog.com/privacy)
 
