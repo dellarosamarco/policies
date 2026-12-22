@@ -1,17 +1,18 @@
 # Privacy Policy – Police Escape: Car Chase Game
 
-**Last updated:** 19 November 2026
+**Last updated:** 22 December 2026
 **App:** Police Escape: Car Chase Game (Italian store listing: "Police Escape: Inseguimento"; Android package `com.MaarcoDev.PoliceEscape`)
 **Contact:** [hoenngames@gmail.com](mailto:hoenngames@gmail.com)
 
-This Privacy Policy explains what information Hoenn Games ("we", "us") and our partners process when you play **Police Escape: Car Chase Game** (the "App" or the "game"), why we process it, and the choices and rights you have.
+This Privacy Policy explains what information Hoenn Games (Google Play developer account "Workout Master"; "we", "us") and our partners process when you play **Police Escape: Car Chase Game** (the "App" or the "game"), why we process it, and the choices and rights you have.
 
 **In short:**
 
 - The game is free and **has no ads**. It does not include any advertising SDK and does not use the advertising ID.
 - We use **Google Firebase** for an anonymous player ID, cloud save, a global leaderboard, game statistics (Firebase Analytics), remote game settings (Remote Config) and crash and performance reports (Firebase Crashlytics).
 - We also use **PostHog** (PostHog, Inc., USA) for game statistics (product analytics). PostHog follows **exactly the same choice** as Firebase Analytics: it never runs before your answer, never for players under 13 (or under 16 in the EEA/UK/CH), and it stops when you switch game statistics off. It uses a random device identifier, records no screen and is never used for advertising.
-- In-app purchases and the optional weekly **VIP subscription** are processed and managed by **Google Play**. We never see your payment card details; you cancel the subscription in Google Play.
+- If you are signed in to **Google Play Games**, your achievements and best scores are also sent to your Play Games profile. You can play without it.
+- In-app purchases, including the one-time **Premium** purchase, and the optional weekly or monthly **VIP subscription** are processed and managed by **Google Play**. We never see your payment card details; you cancel the subscription in Google Play.
 - The game never asks for your name, e-mail, phone number, contacts, photos or precise location.
 - You can play your **first run** straight away. **After the first run** the game asks for your **year of birth** (and, in the EEA/UK/CH, for consent). The game statistics of that first run are kept **only on your phone, in memory**, and are sent **only if you then allow analytics**; otherwise they are deleted. Players **under 13** never get analytics; in the **EEA, the UK and Switzerland** players under 16 never get analytics either, and adults there are asked for consent before analytics are used.
 - **Reminders** (free gift and daily reward) are **local notifications**: they are scheduled on your phone, only if you say yes, and no data is sent to anyone for them.
@@ -21,7 +22,7 @@ This Privacy Policy explains what information Hoenn Games ("we", "us") and our p
 
 ## 1. Who is responsible (data controller) and how to contact us
 
-The data controller for the processing described in this policy is **Hoenn Games**, the developer of the App.
+The data controller for the processing described in this policy is **Hoenn Games**, the developer of the App, which is published on Google Play under the developer account "Workout Master".
 
 For any question about this policy or to exercise your rights, write to **[hoenngames@gmail.com](mailto:hoenngames@gmail.com)**.
 
@@ -68,9 +69,17 @@ PostHog is used **without session replay or any recording of the screen**, and *
 
 Purchases are handled entirely by Google Play Billing. Google processes your payment details under its own privacy policy; we only receive the purchase information Google Play gives to the app (product, purchase token, purchase state and Google's signature), which the game checks on the device before crediting the items.
 
-**VIP subscription.** The optional weekly VIP subscription is sold, billed, renewed and cancelled **by Google Play**. It renews automatically every week until you cancel it in the Google Play app (Payments & subscriptions > Subscriptions); refunds follow Google Play's rules. The game receives only the subscription's purchase information described above and, each time it starts, asks Google Play whether the subscription is still active, so it can give or remove the VIP benefits. The game stores on your device (and in your cloud save) until when VIP is active and the day you last collected the VIP gems.
+**Premium.** Premium is an optional **one-time purchase**: it is paid once, does not renew and is not a subscription. It can be restored with **Restore purchases** in the shop. The game stores on your device (and in your cloud save) that you own it.
 
-### 2.5 Permissions
+**VIP subscription.** The optional VIP subscription (weekly or monthly, where available) is sold, billed, renewed and cancelled **by Google Play**. It renews automatically every week or every month, depending on the plan you chose, until you cancel it in the Google Play app (Payments & subscriptions > Subscriptions); refunds follow Google Play's rules. The game receives only the subscription's purchase information described above and, each time it starts, asks Google Play whether the subscription is still active, so it can give or remove the VIP benefits. The game stores on your device (and in your cloud save) until when VIP is active and the day you last collected the VIP gems.
+
+### 2.5 Google Play Games (optional)
+
+The game uses **Google Play Games Services** for achievements and leaderboards. If Play Games is set up on your phone, it may sign you in automatically when the game starts; otherwise you are asked to sign in only when you open the achievements or the Play Games leaderboard. While you are signed in, the game sends to Google the **achievements** you unlock, your progress towards them and your **best scores**. Google links them to your Play Games profile (player ID), and other players may see them depending on your Play Games privacy settings.
+
+The game does not read your Play Games name, picture or e-mail and does not copy your player ID to our servers. Google handles this data under its own privacy policy. You can play without signing in, and you can manage automatic sign-in and delete your Play Games data in the Google Play Games settings.
+
+### 2.6 Permissions
 
 The App requests only:
 
@@ -89,6 +98,7 @@ The App does **not** request access to your location, contacts, camera, micropho
 | **Game statistics** (Firebase Analytics and PostHog) to understand how the game is played and improve it, measure how many players come back, find where players get stuck or stop playing, and fix problems | Usage data/events, device info, Firebase identifiers, PostHog random device identifier, IP address (approximate location) | **Your consent** (Art. 6(1)(a) GDPR), which you can withdraw at any time. Same rules as above. Game statistics are never used for advertising and never sold. |
 | **Cloud save and restoring your progress** | Anonymous user ID, game progress, purchase records | **Performance of a contract** (Art. 6(1)(b) GDPR): providing the game you chose to play. |
 | **Leaderboard** | Anonymous user ID, generated display name, best score | **Performance of a contract** (Art. 6(1)(b) GDPR): providing a game feature. |
+| **Achievements and leaderboards of Google Play Games** (only if you are signed in) | Play Games player ID (handled by Google), achievements, best scores | **Performance of a contract** (Art. 6(1)(b) GDPR): providing a game feature. |
 | **In-app purchases**: delivering and restoring what you bought | Purchase history and tokens, items credited | **Performance of a contract** (Art. 6(1)(b) GDPR). |
 | **Security and fraud prevention**: checking that purchases are genuine, crediting each purchase only once | Purchase tokens and signatures, device info, IP address | **Legitimate interest** (Art. 6(1)(f) GDPR) in protecting the game, our revenue and other players. |
 | **Remote game settings** (for example offer timing) | Firebase installation ID, device/app info | **Legitimate interest** (Art. 6(1)(f) GDPR) in configuring and operating the game. |
@@ -127,10 +137,11 @@ When we change the partners or purposes listed in the consent dialog, players in
 | Provider | What it does in the App | Privacy policy |
 |---|---|---|
 | **Google** (Firebase Authentication, Cloud Firestore, Firebase Analytics, Remote Config, Firebase Crashlytics) | Anonymous player ID, cloud save, leaderboard, game statistics, remote settings, crash and performance reports | [Google Privacy Policy](https://policies.google.com/privacy) · [Privacy and security in Firebase](https://firebase.google.com/support/privacy) |
-| **Google** (Google Play, Google Play Billing) | App distribution, in-app purchases and the VIP subscription (billing, renewal, cancellation) | [Google Privacy Policy](https://policies.google.com/privacy) |
+| **Google** (Google Play, Google Play Billing) | App distribution, in-app purchases, Premium and the VIP subscription (billing, renewal, cancellation) | [Google Privacy Policy](https://policies.google.com/privacy) |
+| **Google** (Google Play Games Services) | Achievements and leaderboards, only while you are signed in to Play Games | [Google Privacy Policy](https://policies.google.com/privacy) |
 | **PostHog, Inc.** (USA) | Product analytics (game statistics), only with the same choice as Firebase Analytics | [PostHog Privacy Policy](https://posthog.com/privacy) |
 
-Firebase acts as our data processor for the cloud save, leaderboard, analytics, Remote Config and Crashlytics, and PostHog acts as our data processor for game statistics. Google Play processes purchases under its own privacy policy.
+Firebase acts as our data processor for the cloud save, leaderboard, analytics, Remote Config and Crashlytics, and PostHog acts as our data processor for game statistics. Google Play processes purchases, and Google Play Games processes achievements and scores, under Google's own privacy policy.
 
 ## 6. International data transfers
 
@@ -145,7 +156,7 @@ Our providers may process data outside the European Economic Area, the UK and Sw
 - **PostHog analytics data**: events are kept for up to 12 months and then deleted automatically (or anonymised/aggregated so they no longer relate to a device). **Delete my data** resets the PostHog identifier on your device.
 - **Crash and performance reports** (Crashlytics): kept for 90 days, then deleted automatically.
 - **First-run statistics waiting for your choice**: only in the phone's memory, until you answer the consent questions (then sent or deleted) or the game is closed.
-- **Data processed by Google Play**: according to Google's own retention policy.
+- **Data processed by Google Play and Google Play Games**: according to Google's own retention policy.
 
 ## 8. Your rights (EEA, UK and Switzerland)
 
@@ -167,6 +178,8 @@ Under the GDPR, the UK GDPR and the Swiss data protection law you have the right
 - **resets the Firebase Analytics data** and identifier and the **PostHog identifier** on your device and stops analytics;
 - deletes your **privacy choices** and their log on your device; the age question (and, in the EEA/UK/CH, the consent dialog) is shown again.
 
+**Delete my data** does not delete the achievements and scores saved in your Google Play Games profile: you can delete those in the Google Play Games settings.
+
 Your game progress stays on your device; uninstalling the App or clearing its data deletes it.
 
 **Requests by e-mail.** To exercise any other right, or if you cannot use the button, write to **[hoenngames@gmail.com](mailto:hoenngames@gmail.com)**. Because we do not know your name or e-mail, please include your **user ID**: open **Settings > Privacy**, find **User ID for privacy requests** and tap the copy icon next to it (it is shown only while the game is online and connected to the cloud save). We will answer within one month.
@@ -179,7 +192,7 @@ If you are a California resident (or a resident of another US state with a simil
 - **delete** it, and **correct** it if it is inaccurate;
 - **not be discriminated against** for exercising these rights.
 
-**Categories collected** (in the last 12 months): identifiers (anonymous Firebase user ID, Firebase installation IDs, PostHog random device identifier, IP address); commercial information (purchase history and tokens); internet or other electronic network activity (game events, crash and performance reports); approximate geolocation derived from the IP address. We do not collect sensitive personal information.
+**Categories collected** (in the last 12 months): identifiers (anonymous Firebase user ID, Firebase installation IDs, PostHog random device identifier, IP address); commercial information (purchase history and tokens); internet or other electronic network activity (game events, achievements and scores, crash and performance reports); approximate geolocation derived from the IP address. We do not collect sensitive personal information.
 
 **"Sale" and "sharing".** We do not sell or share personal information, and the App has no advertising.
 
