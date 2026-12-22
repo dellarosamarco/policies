@@ -1,7 +1,7 @@
 # Privacy Policy – Velocity Rush 3D: Arcade Racing
 
 **Last updated:** 22 December 2026
-**App:** Velocity Rush 3D: Arcade Racing (Android package `com.MaarcoDev.velocityrush.pro`; free edition, not published: `com.MaarcoDev.velocityrush`)
+**App:** Velocity Rush 3D: Arcade Racing (Android package `com.MaarcoDev.velocityrush.pro`; iOS bundle `com.MaarcoDev.velocityrush`; Android free edition, not published: `com.MaarcoDev.velocityrush`)
 **Contact:** [hoenngames@gmail.com](mailto:hoenngames@gmail.com)
 
 This Privacy Policy explains how Hoenn Games ("we", "us") handles information in **Velocity Rush 3D: Arcade Racing** (the "App" or the "game").
@@ -27,7 +27,7 @@ The game does not access your location, contacts, camera, microphone, photos, fi
 
 ## 4. Third parties
 
-The game is distributed through Google Play. When you download it, Google processes data under its own [Privacy Policy](https://policies.google.com/privacy). The game itself contains no third-party services that collect data.
+The game is distributed through Google Play and the Apple App Store. When you download it, Google or Apple processes data under its own privacy policy ([Google](https://policies.google.com/privacy), [Apple](https://www.apple.com/legal/privacy/)). The game itself contains no third-party services that collect data.
 
 ## 5. Children
 
