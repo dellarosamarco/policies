@@ -2,34 +2,24 @@
 
 **Developer:** MaarcoDev
 **App:** Taco Beach Tycoon (com.MaarcoDev.TacoBeachTycoon)
-**Last updated:** November 2, 2026
+**Last updated:** December 22, 2026
 
-Taco Beach Tycoon does not require you to create an account with an email or password. The Game automatically creates an **anonymous account** used to save your progress in the cloud, which you can optionally link to Google or Apple sign-in.
+Taco Beach Tycoon has **no account of its own**: there is no registration and nothing to delete on our servers. Your game progress is saved only on your device.
 
-## Delete your account from the Game
+## Delete your game data
 
-1. Open Taco Beach Tycoon and go to **Settings**.
-2. Open the **Account** section and tap **Delete account**.
-3. Confirm. Your account and cloud save are deleted immediately.
+Uninstall the Game, or clear its data in the device settings (Settings → Apps → Taco Beach Tycoon → Storage → Clear data). Progress on the device is removed immediately.
 
-## Request deletion by email
+## Request deletion of analytics data
 
-If you can't open the Game anymore, send an email to **hoenngames@gmail.com** with the subject **"Taco Beach Tycoon – Delete my data"**. Include your Player ID (shown in Settings) if you have it, or the email address of the Google/Apple account you linked. We will delete your account and associated data within **30 days** and confirm by email.
+Usage events are linked only to a random device identifier. To ask for their deletion, write to **hoenngames@gmail.com** with the subject **"Taco Beach Tycoon – Delete my data"** and tell us your country, your device model and roughly when you played, so that we can look for them. We answer within **30 days**.
 
-## What data is deleted
-
-- Your account (Firebase Authentication user ID and any linked Google/Apple identity)
-- Your cloud save (game progress (locations, money, upgrades, staff, achievements, settings)) stored in Cloud Firestore
-
-## What data may be retained
+## Data held by others
 
 - **Purchase records** are kept by Google Play / Apple App Store according to their own policies and legal obligations; we do not control them.
-- **Aggregated analytics and crash reports** (Firebase Analytics and Crashlytics) are not linked to your identity and are automatically deleted according to Firebase retention periods (up to 14 months for analytics, 90 days for crash reports).
-- **Advertising data** held by Unity LevelPlay and its ad partners is tied to your device advertising ID, not to your game account. You can reset or delete your advertising ID in your device settings.
-
-## Local data
-
-All data stored on your device is removed when you uninstall the Game.
+- **Google Play Games** achievements and scores can be deleted from your Google Play Games profile settings.
+- **Analytics events** (PostHog) are deleted automatically after up to 12 months.
+- **Advertising data** held by Unity LevelPlay and its ad partners is tied to your device advertising ID. You can reset or delete your advertising ID in your device settings.
 
 ## Contact
 
