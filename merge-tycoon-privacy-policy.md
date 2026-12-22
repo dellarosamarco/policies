@@ -10,7 +10,7 @@ This Privacy Policy explains what information Merge Tycoon ("the app", "we") pro
 
 ## 1. Information stored on your device
 
-Your game progress (coins, items, upgrades, statistics), your settings (sound, music, vibration, notifications, language) and the identifiers of completed in‑app purchases (used to avoid delivering the same purchase twice) are saved locally on your device. **Settings → Delete all my data** deletes your game progress. Your settings and the purchase identifiers stay on the device until you clear the app data or uninstall the app.
+Your game progress (coins, items, upgrades, statistics), your settings (sound, music, vibration, notifications, language) and the identifiers of completed in‑app purchases (used to avoid delivering the same purchase twice) are saved locally on your device. The identifiers of the packs you bought are also part of the game save, so they are included in the cloud save and in transfer codes described below. **Settings → Delete all my data** deletes your game progress. Your settings and the purchase identifiers stay on the device until you clear the app data or uninstall the app.
 
 If backup is turned on in your Android settings, Android may include this data in the device backup stored in your own Google account. That backup is managed by you and Google.
 
