@@ -1,6 +1,6 @@
 # Privacy Policy - Calisthenics Ranking: Level Up
 
-Last updated: November 19, 2026
+Last updated: December 22, 2026
 
 This Privacy Policy explains how the Calisthenics Ranking: Level Up mobile app ("the App"), published on Google Play by Workout Master, collects, uses and protects your information.
 
@@ -23,6 +23,8 @@ This Privacy Policy explains how the Calisthenics Ranking: Level Up mobile app (
 - your IP address, which PostHog uses to derive an approximate location (country, region, city).
 
 PostHog does not record your screen (no session replay) and does not receive your nickname, e-mail, workout titles or advertising ID. Events are linked only to the random identifier above; no personal profile is created in PostHog.
+
+**Camera (optional).** From version 1.0.25, in the push-up and squat max tests you can let the camera count your reps. The App asks for the camera permission only if you choose to use the camera; you can always enter your reps by hand instead. While counting, the camera images are analysed on your device only: no images or video are recorded, saved or uploaded, and only the number of reps is kept. The analysis uses Google ML Kit, which runs on your device and may send Google anonymous technical data (such as performance and device model), never images. Separately, if you choose to film a video proof of a max test, that clip is saved on your device only and leaves it only if you share it.
 
 **Purchases.** Subscriptions and in-app purchases are processed by Google Play. We do not receive or store your payment card details; we only receive the purchase status needed to unlock Premium.
 
