@@ -1,7 +1,7 @@
 # Privacy Policy — Mythbound: Monster Tamer RPG
 
 **Last updated:** November 28, 2026
-**App:** Mythbound: Monster Tamer RPG (Android package `com.MaarcoDev.mythbound`)
+**App:** Mythbound: Monster Tamer RPG (Android package `com.MaarcoDev.mythboundmonstertamer`)
 **Developer:** MaarcoDev
 **Contact:** hoenngames@gmail.com
 
