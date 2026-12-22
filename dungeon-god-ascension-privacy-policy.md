@@ -1,10 +1,10 @@
 # Privacy Policy for Dungeon God: Ascension
 
-**Last updated: November 19, 2026**
+**Last updated: December 22, 2026**
 
 This Privacy Policy explains how **Dungeon God: Ascension** ("the Game", "we", "our") collects, uses, stores, and shares information when you play the game.
 
-Dungeon God: Ascension is a pixel-art roguelite action game for Android. The game works offline; online features such as cloud saves, Google sign-in, leaderboards, in-app purchases, analytics, and crash reporting use third-party services provided by Google, and usage analytics are also sent to PostHog.
+Dungeon God: Ascension is a pixel-art roguelite action game for Android. The game works offline; online features such as cloud saves, Google sign-in, leaderboards, in-app purchases, analytics, and crash reporting use third-party services provided by Google, usage analytics are also sent to PostHog, and installs, app opens, and purchases are measured with the Meta SDK.
 
 ## Data Controller
 
@@ -70,7 +70,24 @@ We also use **PostHog** (PostHog, Inc., USA) for product analytics. PostHog proc
 
 PostHog does **not** record your screen (no session replay) and does not receive your name, e-mail address, Google account details, player name, or the advertising ID. PostHog events are linked only to the random device identifier; no PostHog user profile is created.
 
-### 6. No advertising
+#### Measuring our own ads (Meta)
+
+The Game includes the **Meta SDK** (Meta Platforms) so that we can see which of our own ads on Facebook and Instagram lead to installs and purchases. It sends Meta:
+
+- the **install** and each **opening** of the Game, with Google Play's install referrer;
+- **Google Play purchases** made in the Game: product, price, and currency, never payment details.
+
+Meta also receives the technical data that comes with any connection, such as your IP address, device model, and operating system version. The advertising ID is **not** sent. Meta handles this data under its own [privacy policy](https://www.facebook.com/privacy/policy/).
+
+#### Google Play Games
+
+If you use **Google Play Games Services**, the Game sends Google your achievements and leaderboard scores, linked to your Play Games profile.
+
+#### Notifications
+
+If you allow notifications, the Game schedules a reminder on your device and can receive news through **Firebase Cloud Messaging**, which gives the device a random registration token. You can turn off the reminder in the Game's settings and all notifications in the Android settings.
+
+### 6. No advertising in the Game
 
 The Game does **not** show ads and does **not** use the advertising ID.
 
@@ -82,9 +99,10 @@ We use information to:
 2. let you sign in with Google and restore progress on another device;
 3. show leaderboards;
 4. validate purchases, deliver gems, and prevent fraud;
-5. fix crashes and improve the Game: understand how it is played, measure how many players come back, find where players get stuck or stop playing, and fix problems (Firebase Analytics, Crashlytics, and PostHog). Analytics data is not used for advertising and is never sold;
-6. tune game balance and run A/B experiments through Remote Config;
-7. comply with legal obligations.
+5. fix crashes and improve the Game: understand how it is played, measure how many players come back, find where players get stuck or stop playing, and fix problems (Firebase Analytics, Crashlytics, and PostHog). This data is not used for advertising and is never sold;
+6. measure which of our own ads lead to installs and purchases (Meta SDK);
+7. tune game balance and run A/B experiments through Remote Config;
+8. comply with legal obligations.
 
 ## Legal Bases Under the GDPR
 
@@ -92,6 +110,7 @@ Where the GDPR applies, processing may rely on:
 
 - **performance of a contract (Art. 6(1)(b))** to provide the Game, cloud saves, Google sign-in, leaderboards, and purchases;
 - **legitimate interests (Art. 6(1)(f))** for analytics and crash reporting (Firebase Analytics, Crashlytics, and PostHog), namely our interest in keeping the Game stable and improving it; you have the right to object at any time (see "How to Stop Analytics");
+- **legitimate interests (Art. 6(1)(f))** for measuring the results of our own ads (Meta SDK); you have the right to object at any time;
 - **legitimate interests (Art. 6(1)(f))** for security, fraud prevention, and game-balance configuration;
 - **legal obligations (Art. 6(1)(c))** where processing is required by law.
 
@@ -99,9 +118,10 @@ Where the GDPR applies, processing may rely on:
 
 We share information only as needed to operate the Game with:
 
-- **Google Firebase** — Authentication (anonymous and Google sign-in), Cloud Firestore, Cloud Functions, Analytics, Crashlytics, Remote Config — [firebase.google.com/support/privacy](https://firebase.google.com/support/privacy)
+- **Google Firebase** — Authentication (anonymous and Google sign-in), Cloud Firestore, Cloud Functions, Analytics, Crashlytics, Remote Config, Cloud Messaging — [firebase.google.com/support/privacy](https://firebase.google.com/support/privacy)
 - **PostHog, Inc.** (USA) — product analytics — [posthog.com/privacy](https://posthog.com/privacy)
-- **Google Play** — distribution, billing, and purchase validation — [policies.google.com/privacy](https://policies.google.com/privacy)
+- **Meta Platforms** — measurement of our own ads: installs, app opens, and purchases — [facebook.com/privacy/policy](https://www.facebook.com/privacy/policy/)
+- **Google Play and Google Play Games** — distribution, billing, purchase validation, achievements, and leaderboards — [policies.google.com/privacy](https://policies.google.com/privacy)
 
 We do **not** sell personal data.
 
@@ -110,6 +130,8 @@ Information may also be disclosed if required by law or when reasonably necessar
 ## International Data Transfers
 
 Google may process data outside your country. Where required, transfers are handled using the safeguards provided by applicable law and by Google.
+
+Meta may process data in the United States under the safeguards described in its privacy policy.
 
 PostHog, Inc. is based in the United States, and PostHog analytics data is stored in PostHog's US cloud. These transfers are protected by the European Commission's Standard Contractual Clauses (included in PostHog's Data Processing Agreement) and, where applicable, the EU-U.S. Data Privacy Framework.
 
@@ -132,7 +154,7 @@ The Game currently has no in-app setting to turn off analytics or crash reports.
 
 ## Data Deletion
 
-You can request deletion of your account and data by e-mailing **hoenngames@gmail.com** with the subject "Dungeon God: Ascension – delete my data". To help us find your data, include the Google account e-mail you signed in with, or the anonymous player name shown in the Game. We delete your account, cloud save, and leaderboard entries within 30 days.
+You can delete your account in the Game, from **Settings > Account > DELETE ACCOUNT**. You can also request deletion of your account and data by e-mailing **hoenngames@gmail.com** with the subject "Dungeon God: Ascension – delete my data". To help us find your data, include the Google account e-mail you signed in with, or the anonymous player name shown in the Game. We delete your account, cloud save, and leaderboard entries within 30 days.
 
 Purchase records may be kept where required by law (for example accounting obligations).
 
@@ -148,7 +170,7 @@ We use reasonable technical measures such as HTTPS/TLS, Firebase Authentication,
 
 ## Children's Privacy
 
-Dungeon God: Ascension is not directed to children under 13, and we do not knowingly collect personal data from children. If we learn that such data was collected, we will delete it. Analytics data is pseudonymous and is not used for advertising or profiling.
+Dungeon God: Ascension is not directed to children under 13, and we do not knowingly collect personal data from children. If we learn that such data was collected, we will delete it. The Game shows no ads and does not use the advertising ID.
 
 ## Changes to This Policy
 
