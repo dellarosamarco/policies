@@ -1,6 +1,6 @@
 # Privacy Policy for Dungeon Gods: Solo Leveling
 
-**Last updated: November 19, 2026**
+**Last updated: December 22, 2026**
 
 This Privacy Policy explains how **Dungeon Gods: Solo Leveling** ("the Game", "we", "our") collects, uses, stores, and shares information when you play the game.
 
@@ -30,6 +30,7 @@ We use **PostHog** (PostHog, Inc., USA) for product analytics. PostHog processes
 
 - a **random device identifier** created by the PostHog software when the Game is first started; it is not the advertising ID and is not linked to your account, Google account, name or e-mail address;
 - **usage events**: the Game being installed, updated, opened and sent to the background; screens opened; dungeon runs started, completed, failed or abandoned (dungeon, mode, duration, kills, rooms cleared, what defeated you); daily challenges and live events (start, missions, rewards); onboarding and tutorial steps; features used (for example corruption, Play Games achievements, rating the Game); achievements, level-ups and rank-ups; daily rewards; in-game currency earned and spent; notification permission, notifications received and opened, and the notifications switch; rating prompts; account linked (Google or Apple, without any account details) or deleted; cloud-save conflicts;
+- **errors of the Game**: the error message and the place in the Game's code where it happened (technical text, no personal data);
 - a few **game properties** used to group players: level, rank, number of runs started and dungeons cleared;
 - **device and app information** added automatically: device manufacturer and model, operating system and version, app version and build, language, screen size, time zone and network type;
 - your **IP address**, which PostHog uses to derive an **approximate location** (country, region, city).
