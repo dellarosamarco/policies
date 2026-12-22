@@ -1,7 +1,7 @@
 # Privacy Policy — Kage Strike: Ninja Hero
 
 **Last updated:** November 29, 2026
-**App:** Kage Strike: Ninja Hero (Android package `com.MaarcoDev.kagestrike`)
+**App:** Kage Strike: Ninja Hero (Android package `com.MaarcoDev.kagestrikeninjahero`)
 **Developer:** MaarcoDev
 **Contact:** hoenngames@gmail.com
 
