@@ -1,7 +1,7 @@
 # Privacy Policy — Satoshi Seeker: Idle BTC Hunt
 
-**Last updated:** November 28, 2026
-**App:** Satoshi Seeker: Idle BTC Hunt (Android package `com.MaarcoDev.satoshiseeker`)
+**Last updated:** December 22, 2026
+**App:** Satoshi Seeker: Idle BTC Hunt (Android package `com.MaarcoDev.satoshiseekeridle`)
 **Developer:** MaarcoDev
 **Contact:** hoenngames@gmail.com
 
