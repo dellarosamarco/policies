@@ -19,7 +19,9 @@ This immediately and permanently deletes:
 - your game progress saved on the device (coins, items, upgrades, statistics, collection);
 - your cloud save stored in Google Firebase (Cloud Firestore);
 - your anonymous account (Firebase Authentication);
-- the analytics identifier associated with the app on your device (it is reset).
+- the analytics identifier associated with the app on your device (PostHog): it is replaced with a new random one, so new events are no longer linked to earlier ones.
+
+Your settings (such as sound and language) and the identifiers of completed purchases, used to avoid delivering the same purchase twice, stay on the device until you clear the app data or uninstall the app.
 
 The game then starts again from the beginning.
 
@@ -40,8 +42,10 @@ We confirm and complete the deletion **within 30 days**.
 | Game progress on the device | ✅ Immediately | Also removed when you uninstall the app. |
 | Cloud save (Cloud Firestore) | ✅ Immediately (in‑app) / within 30 days (e‑mail) | |
 | Anonymous account (Firebase Authentication) | ✅ Immediately (in‑app) / within 30 days (e‑mail) | |
-| Transfer codes | ✅ | Automatically deleted after 24 hours anyway. |
-| Analytics data (Firebase Analytics) | ✅ Identifier reset; historical aggregated, pseudonymous events expire within 14 months | Not linked to your identity. |
+| Transfer codes | Automatically | They stop working after 24 hours and are then deleted. |
+| Usage analytics (PostHog) | Identifier replaced in the app; past events on e‑mail request | Pseudonymous, kept for up to 12 months. Not linked to your Player ID, so we may ask for details to find them. |
+| Google Analytics data (versions before 1.0.2 only) | Expires within 14 months | No longer collected. |
+| Achievements and leaderboard score (Google Play Games) | By you, in your Google Play Games profile | Managed by Google. |
 | Crash reports (Firebase Crashlytics) | Expire automatically within 90 days | Contain no personal data. |
 | Purchase records | ❌ Kept by Google Play | Required by Google Play for billing, refunds and tax purposes; managed by Google. |
 
