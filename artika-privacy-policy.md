@@ -41,13 +41,15 @@ PostHog is used **without session replay or any recording of your screen**, and 
 
 **Why and on what legal basis.** We use this data to understand how the Game is used and improve it, measure how many players come back, find where players get stuck or stop playing, and fix crashes and other problems. It is never used for advertising and never sold. Where the GDPR applies, the legal basis is our **legitimate interest** in improving the Game and keeping it stable (Art. 6(1)(f) GDPR); you can object at any time as described below.
 
-**How to switch it off.** Usage statistics and crash reports are **on by default**. Open the Game's **Settings → Privacy** and turn off **"Anonymous stats and crash reports"**: this stops PostHog, Firebase Analytics, and Crashlytics at once (it does not control the Meta SDK, see "Advertising measurement" below), and you can turn it back on whenever you like. Uninstalling the Game also stops all collection, and clearing the app's storage or reinstalling the Game creates a new random PostHog identifier. You can also e-mail **hoenngames@gmail.com** to object or to ask us to delete your analytics data.
+**How to switch it off.** Usage statistics and crash reports are **on by default**. Open the Game's **Settings → Privacy** and turn off **"Anonymous stats and crash reports"**: this stops PostHog, Firebase Analytics, and Crashlytics at once, and from version 1.0.23 of the Game also the Meta SDK (see "Advertising measurement" below), and you can turn it back on whenever you like. Uninstalling the Game also stops all collection, and clearing the app's storage or reinstalling the Game creates a new random PostHog identifier. You can also e-mail **hoenngames@gmail.com** to object or to ask us to delete your analytics data.
 
 ### Advertising measurement (Meta SDK)
 
 The Game shows no ads, but we promote it with ads on Facebook and Instagram. To measure which ads lead to installs and purchases, the Game includes the **Meta (Facebook) SDK**, which sends **Meta Platforms** the app install and app opens, Google Play purchases made in the Game (product, price and currency, never payment details) and your device's **advertising ID**, together with basic device information. Your name, e-mail address and saved game are never sent to Meta.
 
-You can reset or delete your advertising ID, or opt out of ads personalization, in your device settings (Google → Ads). You can also e-mail **hoenngames@gmail.com** to object.
+From version 1.0.23 of the Game, turning off **Settings → Privacy → "Anonymous stats and crash reports"** also stops the Meta SDK: no further data is recorded for Meta, and the SDK no longer starts with the Game. In earlier versions the switch does not control it.
+
+You can also reset or delete your advertising ID, or opt out of ads personalization, in your device settings (Google → Ads). To object you can also e-mail **hoenngames@gmail.com**.
 
 ### No accounts and no ads in the Game
 
