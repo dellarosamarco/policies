@@ -1,8 +1,8 @@
 # Privacy Policy – Ragdoll Lab: Physics Sandbox
 
-**Last updated:** December 22, 2026
+**Last updated:** December 25, 2026
 
-This Privacy Policy explains how **Ragdoll Lab: Physics Sandbox** ("the Game", "we", "us"), developed by MaarcoDev (Google Play developer account "Workout Master"), handles information when you play the Game.
+This Privacy Policy explains how **Ragdoll Lab: Physics Sandbox** ("the Game", "we", "us"), developed by MaarcoDev (Google Play developer account "Workout Master"; also on the Apple App Store, bundle ID `com.maarcodev.ragdolllab`), handles information when you play the Game.
 
 ## 1. Who we are
 
@@ -16,11 +16,11 @@ The Game can be played **offline** and does **not** require an account. We do **
 | Data | Purpose | Where it is stored / processed |
 |---|---|---|
 | Game progress (unlocked items and maps, saved scenes, challenge progress, currency, missions, achievements, settings, language) | Saving your progress | Only locally on your device |
-| Purchase confirmations (product ID, purchase token, order status) | Delivering and restoring in-app purchases | Google Play Billing |
-| Weekly challenge score, only if you are signed in to Google Play Games | Showing your score on the weekly leaderboard | Google Play Games Services |
+| Purchase confirmations (product ID, purchase token, order status) | Delivering and restoring in-app purchases | Google Play Billing (Android) or Apple In-App Purchase (iOS) |
+| Weekly challenge score (Android only), only if you are signed in to Google Play Games | Showing your score on the weekly leaderboard | Google Play Games Services |
 | Usage analytics: random device identifier, gameplay and usage events, device and app information, IP address (used for approximate location) | Understanding how the Game is used and improving it | PostHog, Inc. (US cloud) |
 
-Payments are processed entirely by Google Play. We never receive or store your payment card details.
+Payments are processed entirely by Google Play or the Apple App Store. We never receive or store your payment card details.
 
 ### Usage analytics (PostHog)
 
@@ -33,9 +33,9 @@ The Game uses **PostHog** (PostHog, Inc., USA) for product analytics. Analytics 
 
 The Game does **not** use session replay and does **not** record your screen. Events never contain your name, email, scene names, free text, photos or advertising ID. The Game does not call PostHog's "identify" function, so events are linked only to the random device identifier and **no person profile** is created.
 
-### Google Play Games
+### Google Play Games (Android only)
 
-If you are signed in to **Google Play Games** on your device, your best score in the weekly challenge is sent to Google Play Games Services and shown on the leaderboard with your Play Games profile. Google handles the sign-in and the profile: the Game does not store your Play Games name or player ID and does not send them to PostHog. If you are not signed in, no score is sent and the rest of the Game works the same. You can manage or delete your Play Games data in the Google Play Games app.
+The iPhone version does not use Google Play Games and has no online leaderboard: your best weekly score stays on your device. On Android, if you are signed in to **Google Play Games** on your device, your best score in the weekly challenge is sent to Google Play Games Services and shown on the leaderboard with your Play Games profile. Google handles the sign-in and the profile: the Game does not store your Play Games name or player ID and does not send them to PostHog. If you are not signed in, no score is sent and the rest of the Game works the same. You can manage or delete your Play Games data in the Google Play Games app.
 
 ## 3. How we use information
 
@@ -56,15 +56,16 @@ The Game may show optional **local notifications** (for example when your daily 
 
 ## 5. Sharing screenshots
 
-The Game lets you take a picture of your scene and share it. Sharing happens only when you choose it, through the standard Android share sheet, to the app you pick. We do not receive or store these images (usage analytics only records that a photo was shared).
+The Game lets you take a picture of your scene and share it. Sharing happens only when you choose it, through the standard share sheet of Android or iOS, to the app you pick. We do not receive or store these images (usage analytics only records that a photo was shared).
 
 ## 6. In-app review
 
-The Game may ask you to rate it using the Google Play In-App Review API. The review is handled entirely by Google Play; we do not receive your identity.
+The Game may ask you to rate it using the in-app review prompt of the store. The review is handled entirely by Google Play or the App Store; we do not receive your identity.
 
 ## 7. Third-party services
 
-- Google Play / Google Play Billing / In-App Review / Google Play Games Services: https://policies.google.com/privacy
+- Google Play / Google Play Billing / In-App Review / Google Play Games Services (Android): https://policies.google.com/privacy
+- Apple App Store / In-App Purchase (iOS): https://www.apple.com/legal/privacy/
 - PostHog, Inc. (USA) – product analytics: https://posthog.com/privacy
 
 ### International transfers
