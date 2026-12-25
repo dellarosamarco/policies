@@ -1,12 +1,12 @@
 # Terms of Service – Bastionfall: Tower Defense TD
 
-**Last updated:** November 16, 2026
+**Last updated:** December 25, 2026
 
 These Terms of Service ("Terms") govern your use of **Bastionfall: Tower Defense TD** ("the Game"), developed by MaarcoDev (Google Play developer account "Workout Master"). By downloading or playing the Game you agree to these Terms.
 
 ## 1. License
 
-We grant you a personal, limited, non-exclusive, non-transferable, revocable license to download and play the Game on devices you own or control, for personal and non-commercial use, in accordance with these Terms and the Google Play Terms of Service.
+We grant you a personal, limited, non-exclusive, non-transferable, revocable license to download and play the Game on devices you own or control, for personal and non-commercial use, in accordance with these Terms and the terms of the store you downloaded it from (Google Play Terms of Service, or Apple Media Services Terms and Conditions).
 
 ## 2. Restrictions
 
@@ -14,11 +14,12 @@ You agree not to: copy, modify, reverse engineer, decompile or redistribute the 
 
 ## 3. Virtual currency and in-app purchases
 
-The Game is free to play and offers optional in-app purchases (for example gems, heroes, bundles and permanent upgrades), processed by Google Play Billing.
+The Game is free to play and offers optional in-app purchases (for example gems, heroes, bundles and permanent upgrades), processed by Google Play Billing or, on iPhone and iPad, by the Apple App Store.
 
 - Virtual items and currency (such as gems) have no real-world monetary value, cannot be exchanged for money and are licensed, not sold, to you.
-- Consumable items are used up when spent. Non-consumable items (for example heroes or permanent upgrades) can be restored on the same Google account through the "Restore purchases" option.
+- Consumable items are used up when spent. Non-consumable items (for example heroes or permanent upgrades) can be restored on the same Google account or Apple Account through the "Restore purchases" option.
 - Refunds are handled by Google Play according to its refund policy: https://support.google.com/googleplay/answer/2479637
+- Refunds of App Store purchases are handled by Apple: https://support.apple.com/118223
 - Prices may vary by country and may change over time.
 
 Since game progress is stored locally on your device, uninstalling the Game or clearing its data may delete your progress and consumable items. Non-consumable purchases can be restored.

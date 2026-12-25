@@ -1,6 +1,6 @@
 # Privacy Policy – Bastionfall: Tower Defense TD
 
-**Last updated:** December 22, 2026
+**Last updated:** December 25, 2026
 
 This Privacy Policy explains how **Bastionfall: Tower Defense TD** ("the Game", "we", "us"), developed by MaarcoDev (Google Play developer account "Workout Master"), handles information when you play the Game.
 
@@ -13,14 +13,16 @@ Contact: **hoenngames@gmail.com**
 
 The Game can be played **offline** and does **not** require an account. We do **not** collect your name, email, phone number, contacts, photos, precise (GPS) location or advertising ID. The Game **contains no advertising**. When your device is online, the Game sends pseudonymous **usage analytics** and **crash reports**. From version 1.2.0 they go to **Google Firebase** (Analytics and Crashlytics); up to version 1.1.10 usage analytics went to **PostHog** and no crash reports were sent (see "Usage analytics and crash reports" below).
 
+**iPhone and iPad version.** The version for iPhone and iPad sends **no** usage analytics and **no** crash reports: what this policy says about Firebase and PostHog applies to the Android version only.
+
 | Data | Purpose | Where it is stored / processed |
 |---|---|---|
 | Game progress (levels, stars, gems, heroes, upgrades, quests, settings, language) | Saving your progress | Only locally on your device |
-| Purchase confirmations (product ID, purchase token, order status) | Delivering and restoring in-app purchases | Google Play Billing |
+| Purchase confirmations (product ID, purchase token, order status) | Delivering and restoring in-app purchases | Google Play Billing; Apple App Store on iPhone and iPad |
 | Usage analytics (random device identifier, game events, device and app information, IP address / approximate location) | Understanding how the Game is played and improving it | Google Firebase Analytics (version 1.2.0 and later); PostHog, Inc., USA (up to version 1.1.10) |
 | Crash reports (technical details of the error, device model, operating system and app version, a random installation identifier) | Finding and fixing crashes | Google Firebase Crashlytics (version 1.2.0 and later) |
 
-Payments are processed entirely by Google Play. We never receive or store your payment card details.
+Payments are processed entirely by Google Play or, on iPhone and iPad, by the Apple App Store. We never receive or store your payment card details.
 
 ### Usage analytics and crash reports
 
@@ -51,11 +53,12 @@ The Game may show optional **local notifications** (for example when your daily 
 
 ## 5. In-app review
 
-The Game may ask you to rate it using the Google Play In-App Review API. The review is handled entirely by Google Play; we do not receive your identity.
+The Game may ask you to rate it using the Google Play In-App Review API or, on iPhone and iPad, the App Store rating prompt. The review is handled entirely by the store; we do not receive your identity.
 
 ## 6. Third-party services
 
 - Google Play / Google Play Billing / In-App Review: https://policies.google.com/privacy
+- Apple App Store (iPhone and iPad): https://www.apple.com/legal/privacy/
 - Google Firebase — Analytics and Crashlytics (version 1.2.0 and later) — https://firebase.google.com/support/privacy
 - PostHog, Inc. (USA) — product analytics (up to version 1.1.10) — https://posthog.com/privacy
 
