@@ -18,6 +18,14 @@ Eldermere is a paid single-player open-world adventure game for Android. All cha
 
 Your hero, position, quests, items, coins and settings are stored **only on your device**. We have no servers and we do not receive them.
 
+### Reminders
+
+If you allow it, the Game shows reminders about new events and daily gifts. They are planned **on your device** and nothing is sent to us. You can switch them off in the Game or in the phone settings.
+
+### Ratings
+
+The Game may show the **Google Play** rating card. What you write there is handled by Google under its own privacy policy.
+
 ### Purchase of the Game
 
 The Game is bought through **Google Play**. Google handles the payment under its own privacy policy. We never receive your payment details.
