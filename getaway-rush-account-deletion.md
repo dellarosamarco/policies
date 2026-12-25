@@ -4,6 +4,8 @@
 
 Getaway Rush does not ask you to create an account. To save your progress online and show the rankings, the Game uses an **anonymous Firebase account** created automatically on your device.
 
+**On iPhone** there is no account and nothing is sent to us: uninstalling the Game deletes all its data. Purchase records are kept by Apple. The steps below are for Android.
+
 ## Delete your data in the Game
 
 1. Open **Getaway Rush**.

@@ -2,9 +2,9 @@
 
 _Cindermoor Online was previously named Emberfall Online. The app, package name (com.MaarcoDev.emberfall) and your account are unchanged._
 
-**Last updated:** December 10, 2026
+**Last updated:** December 25, 2026
 
-This Privacy Policy explains how **Cindermoor Online** ("the Game", "we", "us"), developed by MaarcoDev, collects, uses and protects information when you play the Game on Android.
+This Privacy Policy explains how **Cindermoor Online** ("the Game", "we", "us"), developed by MaarcoDev, collects, uses and protects information when you play the Game on Android and iPhone.
 
 Cindermoor Online is an online multiplayer game: to play, your device connects to our game servers, where you meet, chat and play with other players in real time.
 
@@ -15,19 +15,22 @@ Contact: **hoenngames@gmail.com**
 
 ## 2. Information we collect
 
-We do **not** ask for your real name, phone number, location, contacts or photos. When you start the Game, an **anonymous account** is created automatically. You can optionally link it to your Google account to recover your character on another device.
+We do **not** ask for your real name, phone number, location, contacts or photos. When you start the Game, an **anonymous account** is created automatically. On Android you can optionally link it to your Google account to recover your character on another device.
+
+**On iPhone** the Game does not use Firebase: the account is created on our own game server, and the random key that opens it is kept in the Keychain of your device. There is no Google sign-in, no Google Analytics and no Crashlytics. The rows marked "Android only" below do not apply.
 
 | Data | Purpose | Provider |
 |---|---|---|
-| Anonymous user ID, Firebase installation ID and (optional) Google account ID/email used only for sign-in | Account, login, cloud save | Google Firebase (Authentication, Installations) |
-| Character name you choose, character progress (level, class, skills, items, gold, quests, friends, guild, settings) | Cloud save, multiplayer features | Google Cloud Firestore and our game server |
+| Random player ID and device key | Account, login, cloud save on iPhone | Our game server |
+| Anonymous user ID, Firebase installation ID and (optional) Google account ID/email used only for sign-in | Account, login, cloud save | Google Firebase (Authentication, Installations). Android only |
+| Character name you choose, character progress (level, class, skills, items, gold, quests, friends, guild, settings) | Cloud save, multiplayer features | Our game server and, on Android only, Google Cloud Firestore |
 | In-game chat messages (public, party, guild and private) | Delivering messages to other players, moderation, handling reports | Our game server |
 | IP address, connection times, gameplay events (position, combat, trades) | Running the real-time multiplayer game, preventing cheating, fraud and abuse | Our game server |
-| App interactions (screens visited, features used) | Improving balance, content and performance | Google Analytics for Firebase |
-| Crash logs and diagnostics (device model, OS version, stack traces) | Fixing bugs and improving stability | Firebase Crashlytics |
-| Purchase confirmations (product ID, purchase token) | Delivering in-app purchases | Google Play Billing |
+| App interactions (screens visited, features used) | Improving balance, content and performance | Google Analytics for Firebase. Android only |
+| Crash logs and diagnostics (device model, OS version, stack traces) | Fixing bugs and improving stability | Firebase Crashlytics. Android only |
+| Purchase confirmations (product ID, purchase token or signed transaction) | Delivering in-app purchases | Google Play Billing on Android, Apple In-App Purchase on iPhone |
 
-Payments are processed entirely by Google Play. We never receive or store your payment card details.
+Payments are processed entirely by Google Play or by Apple. We never receive or store your payment card details.
 
 ## 3. How we use information
 
@@ -54,7 +57,8 @@ Cindermoor Online does **not** show any advertising and does not use advertising
 Data is processed only by us and by the service providers listed above, which act on our behalf under their own privacy policies:
 
 - Google (Firebase, Google Play): https://policies.google.com/privacy
-- Firebase: https://firebase.google.com/support/privacy
+- Firebase (Android only): https://firebase.google.com/support/privacy
+- Apple (App Store purchases): https://www.apple.com/legal/privacy/
 
 Our game server is hosted by a cloud hosting provider located in the European Union, which stores data on our behalf. We do not share your data with any other third party, except where required by law or to protect the safety of players.
 
