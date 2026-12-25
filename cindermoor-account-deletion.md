@@ -4,9 +4,9 @@ _Cindermoor Online was previously named Emberfall Online. The app, package name 
 
 **Developer:** MaarcoDev
 **App:** Cindermoor Online (com.MaarcoDev.emberfall)
-**Last updated:** December 10, 2026
+**Last updated:** December 25, 2026
 
-Cindermoor Online creates an **anonymous account** automatically (optionally linked to your Google account) to store your characters and let you play online.
+Cindermoor Online creates an **anonymous account** automatically (on Android, optionally linked to your Google account) to store your characters and let you play online.
 
 ## Option 1 – Delete from inside the Game
 
@@ -24,20 +24,20 @@ If you cannot open the Game anymore, write to the same address with your charact
 
 ## What data is deleted
 
-- Your account (Firebase Authentication user ID and any linked Google sign-in)
-- Your characters and progress (level, items, gold, quests, friends, guild membership, settings) stored in Cloud Firestore and on our game server
+- Your account (player ID; on Android also the Firebase Authentication user ID and any linked Google sign-in)
+- Your characters and progress (level, items, gold, quests, friends, guild membership, settings) stored on our game server and, on Android, in Cloud Firestore
 - Your chat messages and server logs linked to your account
 
 ## What data may be retained
 
 - **Messages already delivered** to other players may remain visible to them in their local chat history until it is cleared.
 - **Records of reports and bans** may be kept for up to 12 months to prevent abuse and ban evasion.
-- **Purchase records** are kept by Google Play according to its own policies and legal obligations; we do not control them.
-- **Aggregated analytics and crash reports** (Firebase Analytics and Crashlytics) are not linked to your identity and are automatically deleted according to Firebase retention periods (up to 14 months for analytics, 90 days for crash reports).
+- **Purchase records** are kept by Google Play or Apple according to their own policies and legal obligations; we do not control them.
+- **Aggregated analytics and crash reports** (Firebase Analytics and Crashlytics, Android only) are not linked to your identity and are automatically deleted according to Firebase retention periods (up to 14 months for analytics, 90 days for crash reports).
 
 ## Local data
 
-All data stored on your device is removed when you uninstall the Game.
+All data stored on your device is removed when you uninstall the Game. On iPhone the account key may stay in the device Keychain after uninstalling, so that you find your character again if you reinstall: delete the account in the Game first to remove it.
 
 ## Contact
 

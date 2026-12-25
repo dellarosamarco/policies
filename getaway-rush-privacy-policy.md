@@ -1,10 +1,18 @@
 # Privacy Policy for Getaway Rush
 
-**Last updated: December 9, 2026**
+**Last updated: December 25, 2026**
 
 This Privacy Policy explains how **Getaway Rush** ("the Game", "we", "our") collects, uses, stores, and shares information when you play the game.
 
-Getaway Rush is an arcade police-chase game for Android set in a voxel city. The Game is a paid app. It contains **no ads**. It offers optional **in-app purchases** (gems, boosts, the Chase Pass and the VIP Club subscription). The Game works offline; the optional online features (cloud save and global ranking) use Google Firebase, and achievements and leaderboards use Google Play Games Services.
+Getaway Rush is an arcade police-chase game for Android and iPhone set in a voxel city. The Game is a paid app. It contains **no ads**. It offers optional **in-app purchases** (gems, boosts, the Chase Pass and the VIP Club subscription). The Game works offline; the optional online features (cloud save and global ranking) use Google Firebase, and achievements and leaderboards use Google Play Games Services.
+
+## iPhone version
+
+On iPhone the Game **does not send us any data**. Your progress is saved only on your device, and there are no usage statistics, no crash reports, no cloud save, no ranking, no Google Play Games, no notifications and no "More games" section. The Game does not ask for your year of birth or for consent, because there is nothing to consent to. It does not use the advertising identifier (IDFA).
+
+The Game is purchased through the **App Store**, and in-app purchases and the subscription are processed by **Apple** ([Apple privacy policy](https://www.apple.com/legal/privacy/)). The Game only receives the purchase confirmation (product ID and signed transaction) and keeps it on your device to deliver and restore your items. We never receive your payment details. To delete your data, uninstall the Game.
+
+The sections below about online features, statistics, crash reports and notifications describe the **Android** version.
 
 ## Data Controller
 

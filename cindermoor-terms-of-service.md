@@ -2,7 +2,7 @@
 
 _Cindermoor Online was previously named Emberfall Online. The app, package name (com.MaarcoDev.emberfall) and your account are unchanged._
 
-**Last updated:** December 12, 2026
+**Last updated:** December 25, 2026
 
 These Terms of Service ("Terms") govern your use of **Cindermoor Online** ("the Game"), an online multiplayer game developed by MaarcoDev ("we", "us"). By playing the Game you agree to these Terms. If you do not agree, do not use the Game.
 
@@ -12,7 +12,7 @@ You must be at least 13 years old to play. If you are under the age of majority 
 
 ## 2. Your account
 
-An account is created automatically when you start the Game. You are responsible for activity on your account. You may link it to your Google account to recover it on other devices. You may delete your account at any time (see the [Account and Data Deletion page](cindermoor-account-deletion.md)).
+An account is created automatically when you start the Game. You are responsible for activity on your account. On Android you may link it to your Google account to recover it on other devices. You may delete your account at any time (see the [Account and Data Deletion page](cindermoor-account-deletion.md)).
 
 ## 3. Code of conduct
 
@@ -34,7 +34,9 @@ If you break these Terms we may, at our discretion, warn you, mute you, remove c
 
 ## 5. Virtual items and purchases
 
-The Game contains virtual currency and items, some of which can be purchased with real money through Google Play. Virtual items have no real-world monetary value, cannot be exchanged for real money, and are licensed to you, not sold. Purchases are final except where required by law or by Google Play's refund policy.
+The Game contains virtual currency and items, some of which can be purchased with real money through Google Play or the App Store. Virtual items have no real-world monetary value, cannot be exchanged for real money, and are licensed to you, not sold. Purchases are final except where required by law or by the refund policy of the store you bought from (Google Play or Apple).
+
+**Ember Pass.** The Ember Pass is a monthly subscription that renews automatically until you cancel it. The price is shown in the Game before you buy. Payment is charged to your Google Play or Apple account; you can cancel at any time in the subscription settings of that account, at least 24 hours before the end of the current period to avoid the next charge.
 
 ## 6. Online service
 
@@ -58,6 +60,10 @@ Our [Privacy Policy](cindermoor-privacy-policy.md) explains how we handle your d
 
 We may update these Terms. Changes will be posted on this page with an updated date. Continuing to play after changes means you accept them.
 
-## 11. Contact
+## 11. App Store version
+
+If you downloaded the Game from the App Store, these Terms are between you and MaarcoDev, not Apple. Apple has no obligation to provide maintenance or support for the Game and is not responsible for claims about it. Apple's [standard license agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) also applies. Apple and its subsidiaries are third-party beneficiaries of these Terms and may enforce them against you.
+
+## 12. Contact
 
 **hoenngames@gmail.com**
