@@ -1,6 +1,6 @@
 # Terms of Service - Tile Odyssey: Triple Match
 
-Last updated: November 16, 2026
+Last updated: December 25, 2026
 
 By downloading or using the game Tile Odyssey: Triple Match (com.maarcodev.tileodyssey), published by MaarcoDev, you agree to these Terms.
 
@@ -10,7 +10,15 @@ We grant you a personal, non-exclusive, non-transferable, revocable license to u
 
 ## In-app purchases
 
-The game is free to download, contains no ads, and offers optional in-app purchases (such as coin packs, booster packs, the starter pack, the premium pass and unlimited lives). Purchases are processed by Google Play and are subject to its terms of service and refund policies. Purchased digital content and virtual currency are licensed, not sold, have no cash value and cannot be exchanged for real money. Consumable items are used up when spent; you can restore non-consumable purchases from the in-game shop.
+The game is free to download, contains no ads, and offers optional in-app purchases (such as coin packs, booster packs, the starter pack and unlimited lives) and a subscription. Purchases are processed by Google Play on Android and by the Apple App Store on iPhone, and are subject to the terms of service and refund policies of the store. Purchased digital content and virtual currency are licensed, not sold, have no cash value and cannot be exchanged for real money. Consumable items are used up when spent; you can restore non-consumable purchases from the in-game shop.
+
+## Odyssey Pass subscription
+
+The Odyssey Pass is a monthly subscription. The price is shown in the game before you buy. Payment is charged to your store account when you confirm the purchase, and the subscription renews automatically every month unless you cancel it at least 24 hours before the end of the current period. You can manage or cancel it at any time in the subscription settings of Google Play or of your Apple account. After cancelling, the pass stays active until the end of the period already paid.
+
+## Apple App Store
+
+If you downloaded the game from the App Store, Apple's [Standard End User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) also applies. Apple is not responsible for the game or its support.
 
 ## Acceptable use
 

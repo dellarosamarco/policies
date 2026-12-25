@@ -1,8 +1,8 @@
 # Privacy Policy – Tile Odyssey: Triple Match
 
-**Last updated:** December 22, 2026
+**Last updated:** December 25, 2026
 
-This Privacy Policy explains how **Tile Odyssey: Triple Match** ("the Game", "we", "us"), developed by MaarcoDev (Google Play developer account "Workout Master"), handles information when you play the Game.
+This Privacy Policy explains how **Tile Odyssey: Triple Match** ("the Game", "we", "us"), developed by MaarcoDev (Google Play developer account "Workout Master") for Android and iPhone, handles information when you play the Game.
 
 ## 1. Who we are
 
@@ -18,11 +18,11 @@ The Game works offline and does **not** require an account. We do **not** collec
 | Game progress (levels, stars, coins, boosters, collections, settings, language) | Saving your progress | Only locally on your device |
 | Pseudonymous app activity (screens viewed, levels started/completed/failed, features used, purchase events without payment details), a random app-instance identifier, device and app information (model, operating system, language, app version) and the approximate location derived from the IP address | Understanding how the Game is played, improving balance, content and stability | Google Firebase Analytics (version 1.0.9 and later); PostHog Inc., USA (up to version 1.0.8) |
 | Crash and error reports (technical details of the error, the last actions in the Game such as the level started, device model, operating system and app version, a random installation identifier) | Finding and fixing crashes | Google Firebase Crashlytics (version 1.0.9 and later) |
-| Purchase confirmations (product ID, purchase token, order status) | Delivering and restoring in-app purchases | Google Play Billing |
+| Purchase confirmations (product ID, purchase or transaction identifier, order status) | Delivering and restoring in-app purchases | Google Play Billing (Android), Apple App Store (iPhone) |
 
-Analytics data is pseudonymous: it is not linked to your name, email or Google account and we never send your name, contact details or text you write. Analytics and crash reports are sent only when the device is online. The collection of the advertising ID is switched off.
+Analytics data is pseudonymous: it is not linked to your name, email, Google account or Apple account and we never send your name, contact details or text you write. Analytics and crash reports are sent only when the device is online. The collection of the advertising ID is switched off.
 
-Payments are processed entirely by Google Play. We never receive or store your payment card details.
+Payments are processed entirely by Google Play or the Apple App Store. We never receive or store your payment card details.
 
 ## 3. How we use information
 
@@ -39,11 +39,12 @@ The Game may show optional **local notifications** (for example when your lives 
 
 ## 5. In-app review
 
-The Game may ask you to rate it using the Google Play In-App Review API. The review is handled entirely by Google Play; we do not receive your identity.
+The Game may ask you to rate it using the standard review window of Google Play or the App Store. The review is handled entirely by the store; we do not receive your identity.
 
 ## 6. Third-party services
 
-- Google Play / Google Play Billing: https://policies.google.com/privacy
+- Google Play / Google Play Billing (Android): https://policies.google.com/privacy
+- Apple App Store and in-app purchases (iPhone): https://www.apple.com/legal/privacy/
 - Google Firebase, Analytics and Crashlytics (version 1.0.9 and later): https://firebase.google.com/support/privacy
 - PostHog, analytics (up to version 1.0.8): https://posthog.com/privacy
 
