@@ -18,6 +18,14 @@ Orrery Vault is a paid single-player puzzle game with 3D mechanical boxes for An
 
 Your opened vaults, notebook, medals and settings are stored **only on your device**. We have no servers and we do not receive them.
 
+### Reminders
+
+If you allow notifications, the Game plans short reminders on your device, for example when the gift of the day is ready. They are created on the device and nothing is sent to us. You can turn them off in the settings of the Game or of the phone.
+
+### Rating the Game
+
+Google Play may show its own rating card inside the Game. The rating and the review go to Google, under its privacy policy.
+
 ### Purchase of the Game
 
 The Game is bought through **Google Play**. Google handles the payment under its own privacy policy. We never receive your payment details.
@@ -26,7 +34,7 @@ The Game is bought through **Google Play**. Google handles the payment under its
 
 - No accounts, no sign-in.
 - No analytics, no tracking, no advertising ID.
-- No internet connection is used by the Game.
+- The Game itself sends nothing over the internet.
 - No sale or sharing of personal data.
 
 ## Children
