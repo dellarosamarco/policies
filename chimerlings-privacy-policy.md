@@ -22,6 +22,14 @@ Your creatures, coins, items, codex, tasks and settings are stored **only on you
 
 The Game is bought through **Google Play**. Google handles the payment under its own privacy policy. We never receive your payment details.
 
+### Reminders
+
+If you turn them on, the Game shows a few reminders (gifts, events, feasts). They are prepared by your phone from its own calendar: no message is sent from outside and no token is created. You can turn them off in the settings of the Game at any time.
+
+### Reviews
+
+After an important win the Game may ask Google Play to show its review window. The review is written in Google Play, under Google's own privacy policy: the Game does not know whether you wrote it or what it says.
+
 ## What we do not do
 
 - No accounts, no sign-in.
