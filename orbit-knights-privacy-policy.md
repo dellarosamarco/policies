@@ -1,10 +1,10 @@
 # Privacy Policy for Orbit Knights
 
-**Last updated: December 12, 2026**
+**Last updated: December 25, 2026**
 
 This Privacy Policy explains how **Orbit Knights** ("the Game", "we", "our") handles information when you play the game.
 
-Orbit Knights is a free arcade action game for Android. It contains **no ads**. It offers optional **in-app purchases** (coin packs and one-time packs). The Game works fully offline.
+Orbit Knights is a free arcade action game for Android and iPhone. It contains **no ads**. It offers optional **in-app purchases** (coin packs and one-time packs). The Game works fully offline.
 
 ## Data Controller
 
@@ -24,11 +24,11 @@ If you use **My photo**, you pick a picture from your device. The Game crops it 
 
 ### 3. Videos you create
 
-Videos made in the **Video Studio** are saved to your device's gallery. They leave your device only if **you** share them, through Android's share menu and the app you choose (for example TikTok). Those apps handle the video under their own privacy policies. We do not check whether a video was published.
+Videos made in the **Video Studio** are saved to your device's gallery (on iPhone, to Photos, after you allow the Game to add them; the Game cannot read your photo library). They leave your device only if **you** share them, through your phone's share menu and the app you choose (for example TikTok). Those apps handle the video under their own privacy policies. We do not check whether a video was published.
 
 ### 4. Purchases
 
-In-app purchases are processed by **Google Play Billing**. We receive only purchase confirmations (product ID, purchase token, order status) to deliver and restore your items. We never receive your payment details.
+In-app purchases are processed by **Google Play** on Android and by the **Apple App Store** on iPhone. We receive only purchase confirmations (product ID, purchase or transaction identifier, order status) to deliver and restore your items. We never receive your payment details.
 
 ## What we do not do
 
