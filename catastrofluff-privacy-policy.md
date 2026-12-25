@@ -22,6 +22,10 @@ Your completed levels, stars, collected fish, unlocked cats and accessories, and
 
 The Game is bought through **Google Play**. Google handles the payment under its own privacy policy. We never receive your payment details.
 
+### Reminders
+
+If you allow notifications, the Game shows reminders about the daily challenge and themed events. They are planned **on your device by the Game itself**: nothing is sent from or to a server. You can turn them off in the Game settings or in the Android settings at any time.
+
 ### Ratings
 
 The Game may show the Google Play in-app review dialog. That dialog is provided by Google; we do not receive who rated or what was written there beyond what Google Play publicly shows.
