@@ -1,7 +1,7 @@
 # Privacy Policy — Iron Pump: Gym Idle Tycoon
 
-**Last updated:** December 21, 2026
-**App:** Iron Pump: Gym Idle Tycoon (Android package `com.MaarcoDev.ironpumpgym`)
+**Last updated:** December 25, 2026
+**App:** Iron Pump: Gym Idle Tycoon (Android package and iOS bundle ID `com.MaarcoDev.ironpumpgym`)
 **Developer:** MaarcoDev
 **Contact:** hoenngames@gmail.com
 
@@ -13,11 +13,11 @@ The Game saves your progress only on your device: character stats, gym equipment
 
 ## 2. No advertising and no tracking
 
-The Game contains **no advertising** and no advertising, analytics or tracking SDKs. It does not access the Android Advertising ID.
+The Game contains **no advertising** and no advertising, analytics or tracking SDKs. It does not access the Android Advertising ID or the Apple advertising identifier (IDFA).
 
 ## 3. In-app purchases
 
-Optional in-app purchases (for example packs of in-game gems or a starter pack) are processed entirely by **Google Play Billing**. We never receive your payment details; the Game only receives the purchased product ID and a purchase confirmation, which it stores on your device to deliver and restore your purchases. Google's privacy policy applies to payments: https://policies.google.com/privacy
+Optional in-app purchases (for example packs of in-game gems or a starter pack) are processed entirely by **Google Play Billing** on Android and by **Apple In-App Purchase** (App Store) on iPhone. We never receive your payment details; the Game only receives the purchased product ID and a purchase confirmation, which it stores on your device to deliver and restore your purchases. The store's privacy policy applies to payments: Google https://policies.google.com/privacy, Apple https://www.apple.com/legal/privacy/
 
 ## 4. What we do NOT do
 
