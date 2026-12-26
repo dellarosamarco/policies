@@ -18,7 +18,7 @@ The Game saves your progress (level, currencies, equipment, talents, quests and 
 
 If Android backup is turned on in your phone settings, Google may include the saved progress in your own device backup, under Google's privacy policy.
 
-The purchase of the Game is handled by Google Play. We never receive your payment details.
+The Game is free and has no in-app purchases. Its download is handled by Google Play.
 
 ## Children
 
