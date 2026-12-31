@@ -1,10 +1,10 @@
-# Paintling – Privacy Policy
+# Photo to Anime – Privacy Policy
 
-*Last updated: December 30, 2026*
+*Last updated: December 31, 2026*
 
-This policy explains what data the Paintling app ("Paintling", "we") processes, why, and your rights. The data controller is **Marco Della Rosa**, contact: [hoenngames@gmail.com](mailto:hoenngames@gmail.com).
+This policy explains what data the Photo to Anime: AI Art Album app (first released as Paintling; "Photo to Anime", "we") processes, why, and your rights. The data controller is **Marco Della Rosa**, contact: [hoenngames@gmail.com](mailto:hoenngames@gmail.com).
 
-Paintling does not require an account. We do not ask for your e-mail, phone number or real identity. The app is for adults (18+).
+Photo to Anime does not require an account. We do not ask for your e-mail, phone number or real identity. The app is for adults (18+).
 
 ## 1. Data we process
 
@@ -52,4 +52,4 @@ We may update this policy. Material changes will be announced in the app.
 
 ---
 
-© Paintling · Marco Della Rosa
+© Photo to Anime · Marco Della Rosa
