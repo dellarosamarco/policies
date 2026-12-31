@@ -1,10 +1,10 @@
-# Mirrorlark – Privacy Policy
+# AI Photo Editor – Privacy Policy
 
 *Last updated: December 30, 2026*
 
-This policy explains what data the Mirrorlark app ("Mirrorlark", "we") processes, why, and your rights. The data controller is **Marco Della Rosa**, contact: [hoenngames@gmail.com](mailto:hoenngames@gmail.com).
+This policy explains what data the AI Photo Editor app ("AI Photo Editor", "we") processes, why, and your rights. The data controller is **Marco Della Rosa**, contact: [hoenngames@gmail.com](mailto:hoenngames@gmail.com).
 
-Mirrorlark does not require an account. We do not ask for your e-mail, phone number or real identity.
+AI Photo Editor does not require an account. We do not ask for your e-mail, phone number or real identity.
 
 ## 1. Data we process
 
@@ -45,7 +45,7 @@ Depending on where you live (e.g. under the GDPR) you have the right to access, 
 
 ## 6. AI pictures and age
 
-Pictures are made by an AI, carry Google's invisible SynthID watermark and can contain mistakes. They are not valid for identity documents. You may use only photos of yourself. You can report a picture in the app with the flag button. Mirrorlark is only for people aged 18 or older.
+Pictures are made by an AI, carry Google's invisible SynthID watermark and can contain mistakes. They are not valid for identity documents. You may use only photos of yourself. You can report a picture in the app with the flag button. AI Photo Editor is only for people aged 18 or older.
 
 ## 7. Changes
 
@@ -53,4 +53,4 @@ We may update this policy. Material changes will be announced in the app.
 
 ---
 
-© Mirrorlark · Marco Della Rosa
+© AI Photo Editor · Marco Della Rosa
