@@ -1,10 +1,10 @@
-# Needlewren – Privacy Policy
+# AI Tattoos on Skin – Privacy Policy
 
 *Last updated: December 30, 2026*
 
-This policy explains what data the Needlewren app ("Needlewren", "we") processes, why, and your rights. The data controller is **Marco Della Rosa**, contact: [hoenngames@gmail.com](mailto:hoenngames@gmail.com).
+This policy explains what data the AI Tattoos on Skin app ("AI Tattoos on Skin", "we") processes, why, and your rights. The data controller is **Marco Della Rosa**, contact: [hoenngames@gmail.com](mailto:hoenngames@gmail.com).
 
-Needlewren is for adults only (18+). It does not require an account. We do not ask for your e-mail, phone number or real identity.
+AI Tattoos on Skin is for adults only (18+). It does not require an account. We do not ask for your e-mail, phone number or real identity.
 
 ## 1. Data we process
 
@@ -53,4 +53,4 @@ We may update this policy. Material changes will be announced in the app.
 
 ---
 
-© Needlewren · Marco Della Rosa
+© AI Tattoos on Skin · Marco Della Rosa
