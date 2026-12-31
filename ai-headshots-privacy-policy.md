@@ -1,10 +1,10 @@
-# Lapelshot – Privacy Policy
+# AI Headshots – Privacy Policy
 
-*Last updated: December 30, 2026*
+*Last updated: December 31, 2026*
 
-This policy explains what data the Lapelshot app ("Lapelshot", "we") processes, why, and your rights. The data controller is **Marco Della Rosa**, contact: [hoenngames@gmail.com](mailto:hoenngames@gmail.com).
+This policy explains what data the AI Headshots app ("AI Headshots", "we") processes, why, and your rights. The data controller is **Marco Della Rosa**, contact: [hoenngames@gmail.com](mailto:hoenngames@gmail.com).
 
-Lapelshot does not require an account. We do not ask for your e-mail, phone number or real identity.
+AI Headshots does not require an account. We do not ask for your e-mail, phone number or real identity.
 
 ## 1. Data we process
 
@@ -45,7 +45,7 @@ Depending on where you live (e.g. under the GDPR) you have the right to access, 
 
 ## 6. AI photos and age
 
-Photos are made by an AI, carry a visible "AI" mark and an invisible watermark, and can contain mistakes. They are not valid for identity documents. You may use only your own face. You can report a photo in the app with the flag button. Lapelshot is only for people aged 18 or older.
+Photos are made by an AI, carry a visible "AI" mark and an invisible watermark, and can contain mistakes. They are not valid for identity documents. You may use only your own face. You can report a photo in the app with the flag button. AI Headshots is only for people aged 18 or older.
 
 ## 7. Changes
 
@@ -53,4 +53,4 @@ We may update this policy. Material changes will be announced in the app.
 
 ---
 
-© Lapelshot · Marco Della Rosa
+© AI Headshots · Marco Della Rosa
