@@ -1,10 +1,10 @@
-# Hangwell – Privacy Policy
+# AI Outfit Planner & Stylist (formerly Hangwell) – Privacy Policy
 
-*Last updated: December 29, 2026*
+*Last updated: December 31, 2026*
 
-This policy explains what data the Hangwell app ("Hangwell", "we") processes, why, and your rights. The data controller is **Marco Della Rosa**, contact: [hoenngames@gmail.com](mailto:hoenngames@gmail.com).
+This policy explains what data the app "AI Outfit Planner & Stylist", also shown as "Outfit Planner" and formerly called "Hangwell" ("Outfit Planner", "we"), processes, why, and your rights. The data controller is **Marco Della Rosa**, contact: [hoenngames@gmail.com](mailto:hoenngames@gmail.com).
 
-Hangwell does not require an account. We do not ask for your e-mail, phone number or real identity.
+Outfit Planner does not require an account. We do not ask for your e-mail, phone number or real identity.
 
 ## 1. Data we process
 
@@ -53,4 +53,4 @@ We may update this policy. Material changes will be announced in the app.
 
 ---
 
-© Hangwell · Marco Della Rosa
+© AI Outfit Planner & Stylist · Marco Della Rosa
