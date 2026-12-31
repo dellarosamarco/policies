@@ -16,7 +16,7 @@ Needlewren is for adults only (18+). It does not require an account. We do not a
 - **Credits and counters**: your credits, your subscription period and the number of photos checked today are stored with your anonymous ID.
 - **Reports**: if you report a picture, we store the reason and a shortened code of your anonymous ID. We do not receive the picture.
 - **Purchase data**: Google Play handles payments. Our server receives the purchase token and order number to verify the purchase with Google Play and add your credits. We never receive your payment card details.
-- **Analytics and crash reports**: Firebase Analytics records how the app is used (for example screens opened, area of the body chosen from the list, designs drawn and purchases started, with an app instance ID) and Firebase Crashlytics records crash reports, to improve the app. They are not used for advertising.
+- **Analytics and crash reports**: Firebase Analytics records how the app is used (for example screens opened, area of the body chosen from the list, designs drawn and purchases started and completed, with an app instance ID and an approximate location, such as country or city, that Google derives from the masked IP address; the app never asks for your GPS position) and Firebase Crashlytics records crash reports, to improve the app. They are not used for advertising.
 
 The photos are not used to identify you: we do not extract face or body measurements from them.
 
