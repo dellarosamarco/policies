@@ -12,10 +12,10 @@ AI Home Decor does not require an account. We do not ask for your name, e-mail, 
 - **Anonymous ID**: when you open the app we create an anonymous Firebase Authentication ID. It is not linked to your name, e-mail or phone number.
 - **Device identifier**: the Android ID of your phone is sent to our server, which stores only an irreversible code (hash) computed from it, with the free image used, the credits left and the active plan.
 - **Request records**: for each image we keep, for about 3 days, a record without photos, so that a request sent twice is not paid twice. We also count failed tries for the day.
-- **Country**: the country of your Google Play or phone settings is sent to our server to know how many images each purchase includes. The app does not use your location.
+- **Country**: the country of your Google Play or phone settings is sent to our server to know how many images each purchase includes. The app never asks for your phone's location.
 - **Purchase data**: Google Play handles payments. Our server receives the purchase token and order number, checks them with Google Play and stores irreversible codes computed from them. We never receive your payment card details.
 - **Reports**: if you report an image, we store the reason, what you write and, only if you choose to attach it, a small copy of the image. Reports are deleted after about 90 days.
-- **Analytics and crash reports**: Firebase Analytics records how the app is used (for example screens opened, images requested and purchases started, with an app instance ID) and Firebase Crashlytics records crash reports, to improve the app. They are not used for advertising.
+- **Analytics and crash reports**: Firebase Analytics records how the app is used (for example screens opened, images requested and purchases started, with an app instance ID and an approximate location, such as your country or city, worked out from a masked IP address) and Firebase Crashlytics records crash reports, to improve the app. They are not used for advertising.
 
 ## 2. Why we process it
 
