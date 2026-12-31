@@ -1,17 +1,17 @@
-# Brannik – Privacy Policy
+# AI Workout Coach – Privacy Policy
 
 *Last updated: December 30, 2026*
 
-This policy explains what data the Brannik app ("Brannik", "we") processes, why, and your rights. The data controller is **Marco Della Rosa**, contact: [hoenngames@gmail.com](mailto:hoenngames@gmail.com).
+This policy explains what data the AI Workout Coach app ("the app", "we") processes, why, and your rights. The data controller is **Marco Della Rosa**, contact: [hoenngames@gmail.com](mailto:hoenngames@gmail.com).
 
-Brannik does not require an account. We do not ask for your name, e-mail or phone number. The app is for adults (18 and over).
+The app does not require an account. We do not ask for your name, e-mail or phone number. The app is for adults (18 and over).
 
 ## 1. Data we process
 
 - **Anonymous ID**: when you open the app we create an anonymous Firebase Authentication ID. It is not linked to your name, e-mail or phone number.
 - **Your training**: your answers, plan, chat with the coach and workout history are stored **only on your device**.
 - **Requests to the coach**: your goal, level, days, minutes, equipment, today's workout, how the last workouts felt, what you write in the chat and your language are sent to our server and to Google's Gemini model through Vertex AI to write plans and answers. They are **not stored** on our server, unless you report an answer. If you write about pain or your health, that text is processed only to answer you, and the app replies with a fixed safety message. Please do not write more about your health than you need to.
-- **Voice**: if you speak instead of typing, the speech service of your phone turns your voice into text. Brannik receives only the text and does not record audio.
+- **Voice**: if you speak instead of typing, the speech service of your phone turns your voice into text. The app receives only the text and does not record audio.
 - **Form check videos** (only if this feature is available in your app and you choose to use it): a short video without sound is sent to our server and to Gemini to check your technique, then deleted. It is **not stored** and it is not used to identify you.
 - **Device identifier**: the Android ID of your phone is sent to our server, which stores only an irreversible code (hash) computed from it, with your credits, your subscription state and the free uses already made. It lets you find your credits again after reinstalling and applies the free limit.
 - **Usage counters**: total numbers of requests and costs, not linked to you.
@@ -46,7 +46,7 @@ Depending on where you live (e.g. under the GDPR) you have the right to access, 
 
 ## 6. Not medical advice
 
-Brannik is not a medical device. Plans and answers are written by an AI and can be wrong. You can report an answer in the app with the flag button. Stop if something hurts and ask a doctor.
+The app is not a medical device. Plans and answers are written by an AI and can be wrong. You can report an answer in the app with the flag button. Stop if something hurts and ask a doctor.
 
 ## 7. Changes
 
@@ -54,4 +54,4 @@ We may update this policy. Material changes will be announced in the app.
 
 ---
 
-© Brannik · Marco Della Rosa
+© AI Workout Coach · Marco Della Rosa
