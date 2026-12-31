@@ -1,10 +1,10 @@
-# Roomelier – Privacy Policy
+# AI Home Decor – Privacy Policy
 
 *Last updated: December 30, 2026*
 
-This policy explains what data the Roomelier app ("Roomelier", "we") processes, why, and your rights. The data controller is **Marco Della Rosa**, contact: [hoenngames@gmail.com](mailto:hoenngames@gmail.com).
+This policy explains what data the AI Home Decor app ("AI Home Decor", "we") processes, why, and your rights. The data controller is **Marco Della Rosa**, contact: [hoenngames@gmail.com](mailto:hoenngames@gmail.com).
 
-Roomelier does not require an account. We do not ask for your name, e-mail, phone number or address.
+AI Home Decor does not require an account. We do not ask for your name, e-mail, phone number or address.
 
 ## 1. Data we process
 
@@ -42,7 +42,7 @@ Depending on where you live (e.g. under the GDPR) you have the right to access, 
 
 ## 6. AI images and age
 
-Images are made by an AI and can be wrong: check measurements before you buy furniture or start work. You can report an image in the app. Roomelier is for people aged 18 and over.
+Images are made by an AI and can be wrong: check measurements before you buy furniture or start work. You can report an image in the app. AI Home Decor is for people aged 18 and over.
 
 ## 7. Changes
 
@@ -50,4 +50,4 @@ We may update this policy. Material changes will be announced in the app.
 
 ---
 
-© Roomelier · Marco Della Rosa
+© AI Home Decor · Marco Della Rosa
