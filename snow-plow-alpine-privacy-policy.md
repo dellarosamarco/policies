@@ -24,6 +24,10 @@ If Android backup is turned on in your phone settings, Google may include the sa
 
 If you choose to steer by tilting the phone, the Game reads the accelerometer while you drive. The readings are used at that moment to turn the wheel and are neither stored nor sent.
 
+### Reminders and ratings
+
+If you turn on the daily reminder, the Game asks for the Android notification permission and plans the reminders **on your device**. Nothing is sent to us, and you can turn them off in the Game settings at any time. The Game may also show the Google Play rating card: what you write there goes to Google Play, under Google's privacy policy.
+
 ### Purchase of the Game
 
 The Game is bought through **Google Play**. Google handles the payment under its own privacy policy. We never receive your payment details.
